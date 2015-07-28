@@ -1,4 +1,4 @@
-Palvelulle on perustettu kehittäjien väliseen kommunikaatioon julkinen tie.digitraffic.fi Google-ryhmä.
+Palvelulle on perustettu kehittäjien väliseen kommunikaatioon julkinen road.digitraffic.fi Google-ryhmä.
 
 
 
