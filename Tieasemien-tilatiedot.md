@@ -38,10 +38,3 @@ siis **kerran 5 minuutissa**.
     * **4** = linja varattu
     * **5** = yhteys syntyi, mutta asemalta ei saatu dataa
 *  **updated** tilan päivitysajankohta
-
-
-
-
-
-
-{{fbc>}}
