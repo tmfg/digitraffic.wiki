@@ -10,28 +10,9 @@ Viesti päivitetään aina kun uutta mediaanidataa on vastaanotettu MTP:stä, el
 minuutissa**. Jos MTP ei lähetä uutta dataa normaalisti, viestin päivitysväli on vastaavasti 
 pitempi.
 
+    WSDL: http://tie.digitraffic.fi/services/trafficFluency?wsdl
 
-`<WRAP left round info 100%>`
-
-**OpenDigitraffic**
-
-WSDL: http://open.digitraffic.fi/services/trafficFluency?wsdl
-
-IF: http://open.digitraffic.fi/services/trafficFluency
-
-`</WRAP>`
-
-`<WRAP left round info 100%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/trafficFluency?wsdl
-
-
-IF: http://stp.gofore.com/sujuvuus/ws/trafficFluency
-
-`</WRAP>`
-
+    IF: http://tie.digitraffic.fi/services/trafficFluency
 
 
 
@@ -77,9 +58,3 @@ IF: http://stp.gofore.com/sujuvuus/ws/trafficFluency
     * **-1** = havaintojen lukumäärä ei tiedossa
 
 
-
-----
-Kommentit ja kysymykset:
-
-
-{{fbc>}}
