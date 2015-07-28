@@ -15,8 +15,6 @@
     * [Tiejaksojen keliennusteet](Tiejaksojen keliennusteet)
     * [Liikenteen häiriötiedot](Liikenteen häiriötiedotteet)
 
-*  [Hyödyntäjät](utilise)
-
 *  [Yhteystiedot](yhteystiedot)
 
 *  [Kokeile rajapintaa](soapui)
