@@ -10,7 +10,7 @@
     * [Ajantasaiset LAM-mittaustiedot](Ajantasaiset LAM mittaustiedot)
     * [Ajantasaiset vapaat nopeudet](freeflowspeeds)
     * [Tiesääasemien ajantasaiset mittaustiedot](roadweather)
-    * [Tieasemien tilatiedot](roadstationstatuses)
+    * [Tieasemien tilatiedot](Tieasemien tilatiedot)
     * [Kelikameroiden esiasetukset](Kelikameroiden esiasetukset)
     * [Tiejaksojen keliennusteet](Tiejaksojen keliennusteet)
     * [Liikenteen häiriötiedot](Liikenteen häiriötiedotteet)
