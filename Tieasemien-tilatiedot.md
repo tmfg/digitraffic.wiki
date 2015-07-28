@@ -1,30 +1,13 @@
-# Tieasemien tilatiedot
-
 Viesti sisältää kaikien asematyyppien keruun ja anturilaskennan onnistumistiedon. Aseman 
 tila annetaan LAM-asemia lukuunottamatta kaikille asematyypeille.
 
 Viesti päivitetään kun Liikenneviraston palvelimelta saadaan uudet tilatiedot. Tyypillisesti 
 siis **kerran 5 minuutissa**.
 
-`<WRAP left round info 80%>`
 
-**OpenDigitraffic**
-
-WSDL: http://open.digitraffic.fi/services/roadStationStatuses?wsdl
-
-IF: http://open.digitraffic.fi/services/roadStationStatuses
-
-`</WRAP>`
-
-`<WRAP left round info 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/roadStationStatuses?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/roadStationStatuses
-
-`</WRAP>`
+    WSDL: http://tie.digitraffic.fi/services/roadStationStatuses?wsdl
+    
+    IF: http://tie.digitraffic.fi/services/roadStationStatuses
 
 
 
@@ -56,8 +39,6 @@ IF: http://stp.gofore.com/sujuvuus/ws/roadStationStatuses
     * **5** = yhteys syntyi, mutta asemalta ei saatu dataa
 *  **updated** tilan päivitysajankohta
 
-
-----
 
 
 
