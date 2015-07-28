@@ -4,81 +4,75 @@ Ajantasaiset sujuvuustiedot
 
 
 
-http://tie.digitraffic.fi/services/trafficFluency
+
 
 Ajantasaiset matka-aikatiedot
 	
 
-http://tie.digitraffic.fi/services//journeyTime
+
 
 Edellisen päivän sujuvuuden historiatiedot
 	
 
-http://tie.digitraffic.fi/services/dayData
+
 
 Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot
 	
 
-http://tie.digitraffic.fi/services/averageDayData
+
 
 Ajantasaiset LAM-mittaustiedot
 	
 
-http://tie.digitraffic.fi/services/lamData
+
 
 Ajantasaiset vapaat nopeudet
 	
 
-http://tie.digitraffic.fi/services/freeFlowSpeeds
+
 
 Tiesääasemien ajantasaiset mittaustiedot
 	
 
-http://tie.digitraffic.fi/services/roadWeather
+
 
 Tieasemien tilatiedot
 	
 
-http://tie.digitraffic.fi/services/roadStationStatuses
+
 
 Kelikameroiden esiasetukset
 	
 
-http://tie.digitraffic.fi/services/cameraPresets
+
 
 Tiejaksojen keliennusteet
 	
 
-http://tie.digitraffic.fi/services/roadConditions
+
 
 Häiriötiedotteet
 	
 
-http://tie.digitraffic.fi/services/trafficDisorders
 
 
 
 
-| Rajapinta                                                                    | Open   | Pro    | 
+
+| Rajapinta                                                                    | url   |     | 
 | ---------                                                                    | ----   | ---    | 
-| Ajantasaiset sujuvuustiedot                                                  | kyllä | kyllä | 
-| Ajantasaiset matka-aikatiedot                                                | ei     | kyllä | 
-| Edellisen päivän sujuvuuden historiatiedot                                 | ei     | kyllä | 
-| Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot | ei     | kyllä | 
-| Ajantasaiset LAM-mittaustiedot                                               | kyllä | kyllä | 
-| Ajantasaiset vapaat nopeudet                                                 | kyllä | kyllä | 
-| Tiesääasemien ajantasaiset mittaustiedot                                   | kyllä | kyllä | 
-| Tieasemien tilatiedot                                                        | kyllä | kyllä | 
-| Kelikameroiden esiasetukset                                                  | kyllä | kyllä | 
-| Tiejaksojen keliennusteet                                                    | kyllä | kyllä | 
-| Häiriötiedotteet                                                           | kyllä | kyllä | 
-| Liikenneviraston FTP-palvelin                                                | ei     | kyllä | 
+| Ajantasaiset sujuvuustiedot                                                  | http://tie.digitraffic.fi/services/trafficFluency | kyllä | 
+| Ajantasaiset matka-aikatiedot                                                | http://tie.digitraffic.fi/services//journeyTime     | kyllä | 
+| Edellisen päivän sujuvuuden historiatiedot                                 | http://tie.digitraffic.fi/services/dayData     | kyllä | 
+| Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot | http://tie.digitraffic.fi/services/averageDayData     | kyllä | 
+| Ajantasaiset LAM-mittaustiedot                                               | http://tie.digitraffic.fi/services/lamData | kyllä | 
+| Ajantasaiset vapaat nopeudet                                                 | http://tie.digitraffic.fi/services/freeFlowSpeeds | kyllä | 
+| Tiesääasemien ajantasaiset mittaustiedot                                   | http://tie.digitraffic.fi/services/roadWeather | kyllä | 
+| Tieasemien tilatiedot                                                        | http://tie.digitraffic.fi/services/roadStationStatuses | kyllä | 
+| Kelikameroiden esiasetukset                                                  | http://tie.digitraffic.fi/services/cameraPresets | kyllä | 
+| Tiejaksojen keliennusteet                                                    | http://tie.digitraffic.fi/services/roadConditions | kyllä | 
+| Häiriötiedotteet                                                           | http://tie.digitraffic.fi/services/trafficDisorders | kyllä | 
 
-## Open Digitraffic
-
-Avoin ja ilmainen kaikille. Käyttäjältä vaaditaan rajapintakyselyn otsikkotietoihin sovelluksen tai ohjelman nimi ja yhteystieto (sähköpostiosoite). Avoimet rajapinnat ovat näillä ehdoilla käytettävissä toistaiseksi. Palvelun tuottaja varaa oikeuden muutoksiin.
-
-Julkisen Digitrafficin käyttäjien kysymykset tulee esittää wikisivustolla. Tätä varten jokaiselta sivulta löytyy Comments -ominaisuus. 
 
 #### HTTP-otsakkeet
 
