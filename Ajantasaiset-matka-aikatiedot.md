@@ -1,7 +1,3 @@
-# Ajantasaiset matka-aikatiedot
-
-`<WRAP center round important 100%>`
-
 **Digitraffic -tiedote 23.6.2014:** Matka-aikatietopalvelu uudistuu
 
 Matka-aikatietopalvelu uudistuu kesän 2014 aikana. Nykyisestä kamerapohjaisesta järjestelmästä siirrytään mobiiliverkon seurantaan pohjautuvaan palveluun, jota täydennetään GPS-pohjaisella tiedolla.
