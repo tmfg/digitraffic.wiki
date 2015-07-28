@@ -1,50 +1,13 @@
-# Tiesääasemien ajantasaiset mittaustiedot
-
 Viesti sisältää tiesääasemien viimeisimmät mittaustiedot.
 
 Viestissä on kullekin tiesääasemalle kyseisen aseman anturiarvot.
 
-Viesti päivitetään, kun Liikenneviraston palvelimelta saadaan uudet tiesääasemien tiedot. 
+Viesti päivitetään, kun Liikenneviraston palvelimelta saadaan uudet tiesääasemien tiedot, tyypillisesti siis kerran 5 minuutissa.
 
-**Tyypillisesti siis kerran 5 minuutissa**.
+    WSDL: http://tie.digitraffic.fi/services/roadWeather?wsdl
 
-`<WRAP left round box 80%>`
+    IF: http://tie.digitraffic.fi/services/roadWeather
 
-**OpenDigitraffic**
-
-WSDL: http://open.digitraffic.fi/services/roadWeather?wsdl
-
-IF: http://open.digitraffic.fi/services/roadWeather
-`</WRAP>`
-
-`<WRAP left round box 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/roadWeather?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/roadWeather
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:meta_rws_stations_2014_09_23.xlsx|Tiesääasemien staattiset tiedot (XLSX)}}
-päivitetty: 24.9.2014
-
-`<del>`{{:meta_rws_stations_2014.xls|Tiesääasemien staattiset tiedot (XLS)}}`</del>`
-päivitetty: 26.6.2014
-
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:tiesaaasemien_anturit.xls|Tiesääasemissa tarjolla olevat anturit (XLS)}}
-päivitetty: 3.7.2014
-
-`<del>`{{:meta_tarjottavat_anturit.xls|Tiesääasemissa tarjolla olevat anturit (XLS)}}`</del>`
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:meta_rws_sensors.pdf|Tiesääasemien anturitietojen kuvaus (PDF)}}
-`</WRAP>`
 ### Viestin kenttien selitykset:
 
 
@@ -171,7 +134,3 @@ päivitetty: 3.7.2014
 
 *  **friction3number** anturi 181 (KITKA3_LUKU)
 
-
-----
-
-{{fbc>}}
