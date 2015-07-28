@@ -11,5 +11,10 @@ Digitrafficin rautatieliikenteen avointa dataa on saatavissa osoitteesta [http:/
 Digitraffic on avoimen datan palvelu. Kaiken palvelusta saatavan tiedon ja palvelun dokumentaation käyttölupa on Creative Commons 4.0 Nimeä.
 
 
+> **Digitraffic -tiedote 28.7.2015:** Matka-aikatietopalvelu uudistuu
+
+> Matka-aikatietopalvelu uudistuu. Nykyisestä kamerapohjaisesta järjestelmästä siirrytään mobiiliverkon seurantaan pohjautuvaan Sujuva-nimiseen palveluun, jota täydennetään GPS-pohjaisella tiedolla. Ennen uuden järjestelmän käyttöönottoa voimme tarjota sujuvuustietoa vain pääkaupunkiseudun tieverkolta. Uuden järjestelmän käyttöönotosta ja tarkemmasta aikataulusta tiedotetaan näillä sivuilla kun asia tulee ajankohtaiseksi.
+> Uudessa järjestelmässä tiedon hyödyntäminen Digitrafficin kautta säilyy pitkälti ennallaan, mutta voi vaatia pieniä muutoksia rajapintoja hyödyntävissä ohjelmissa. Käytännössä muutokset tuovat mahdollisuuden välittää enemmän tiedon laatua kuvailevaa informaatiota. Uudistuksen yhteydessä matka-aikalinkkien verkko muuttuu. Uusi palvelu sisältää matka-aikalinkkejä huomattavasti nykyistä palvelua enemmän.
+
 
 
