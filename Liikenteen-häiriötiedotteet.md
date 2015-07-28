@@ -19,7 +19,6 @@ Uudet häiriötiedotteet käydään hakemassa **kolmen minuutin** välein Liiken
 
 Liikennevirasto käyttää häiriötiedoterajapinnassa [muutettua Datex2.2.1-skeemaa](https///github.com/finnishtransportagency/metadata/blob/60298d76b0471e7486857f79672a67bffe643bc6/schema/DATEXIISchema_2_2_1_with_definitions_FI.xsd).
 
-{{:datex2-web_service.pdf|rajapintakuvaus (PDF)}}
 
 {{:alertc.pdf|Ohje Alert-C -pisteistön käytöstä}}
 
