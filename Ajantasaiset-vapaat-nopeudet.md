@@ -1,4 +1,3 @@
-# Ajantasaiset vapaat nopeudet
 
 `<WRAP center round important 100%>`
 Digitraffic -tiedote 23.6.2014: Matka-aikatietopalvelu uudistuu
