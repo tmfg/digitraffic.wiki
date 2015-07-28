@@ -1,6 +1,4 @@
-# Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot 
 
-`<WRAP center round important 100%>`
 
 **Digitraffic -tiedote 23.6.2014:** Matka-aikatietopalvelu uudistuu
 
@@ -25,24 +23,11 @@ Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa. Päivitetty viest
 03:00 Suomen aikaa. Viestin suuresta koosta johtuen viestiä ei saa (tarpeettomasti, kun **päivitys on kerran 
 vuorokaudessa**) hakea toistuvasti samana päivänä.
 
-`<WRAP left round alert 80%>`
+    WSDL: http://tie.digitraffic.fi/services/dayData?wsdl
+    
+    IF: http://tie.digitraffic.fi/services/dayData
 
-**OpenDigitraffic**
 
-rajattu avoimen käyttöoikeuden ulkopuolelle. Rajapintaan ei pääsyä.
-
-Käyttäjä voi itse muodostaa historiatiedot.
-`</WRAP>`
-
-`<WRAP left round info 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/averageDayData?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/averageDayData
-
-`</WRAP>`
 
 
 
@@ -75,7 +60,6 @@ IF: http://stp.gofore.com/sujuvuus/ws/averageDayData
     * **sp** keskinopeus km/h
 
 
-----
 
 
 
