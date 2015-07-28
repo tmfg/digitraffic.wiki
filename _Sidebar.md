@@ -5,7 +5,7 @@
 *  [Rajapinnat](rajapinnat)
     * [Ajantasaiset sujuvuustiedot](Ajantasaiset sujuvuustiedot)
     * [Ajantasaiset matka-aikatiedot](Ajantasaiset matka aikatiedot)
-    * [Edellisen päivän sujuvuuden historiatiedot](daydata)
+    * [Edellisen päivän sujuvuuden historiatiedot](Edellisen päivän sujuvuuden historiatiedot)
     * [Edellisen päivän 12 viikon sujuvuustiedot](Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot)
     * [Ajantasaiset LAM-mittaustiedot](Ajantasaiset LAM mittaustiedot)
     * [Ajantasaiset vapaat nopeudet](freeflowspeeds)
