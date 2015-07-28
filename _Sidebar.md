@@ -4,16 +4,16 @@
 
 *  [Rajapinnat](rajapinnat)
     * [Ajantasaiset sujuvuustiedot](Ajantasaiset sujuvuustiedot)
-    * [Ajantasaiset matka-aikatiedot](journeytime)
+    * [Ajantasaiset matka-aikatiedot](Ajantasaiset matka aikatiedot)
     * [Edellisen päivän sujuvuuden historiatiedot](daydata)
-    * [Edellisen päivän 12 viikon sujuvuustiedot](averagedaydata)
+    * [Edellisen päivän 12 viikon sujuvuustiedot](Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot)
     * [Ajantasaiset LAM-mittaustiedot](Ajantasaiset LAM mittaustiedot)
     * [Ajantasaiset vapaat nopeudet](freeflowspeeds)
     * [Tiesääasemien ajantasaiset mittaustiedot](roadweather)
     * [Tieasemien tilatiedot](roadstationstatuses)
     * [Kelikameroiden esiasetukset](Kelikameroiden esiasetukset)
     * [Tiejaksojen keliennusteet](Tiejaksojen keliennusteet)
-    * [Liikenteen häiriötiedot](trafficdisorders)
+    * [Liikenteen häiriötiedot](Liikenteen häiriötiedotteet)
 
 *  [Hyödyntäjät](utilise)
 
