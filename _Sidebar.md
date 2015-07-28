@@ -21,7 +21,6 @@
 
 *  [Kokeile rajapintaa](soapui)
 
-*  [Kirjaudu sisään](http://stp.gofore.com/sujuvuus/)
 
 **In English**
 
@@ -42,7 +41,6 @@
     * [Road weather forecasts](roadconditions_en)
     * [Traffic disorders](trafficdisorders_en)
 
-*  [Utilisers](utilise)
 
 *  [Contact information](yhteystiedot_en)
 
