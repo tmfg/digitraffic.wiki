@@ -8,12 +8,8 @@ Digitraffic-palvelua uudistetaan lähivuosien aikana ja kehitystyössä otetaan 
 
 Digitrafficin rautatieliikenteen avointa dataa on saatavissa osoitteesta [http://rata.digitraffic.fi](http://rata.digitraffic.fi).
 
+Digitraffic on avoimen datan palvelu. Kaiken palvelusta saatavan tiedon ja palvelun dokumentaation käyttölupa on Creative Commons 4.0 Nimeä.
 
 
-***
-![Creative Commons -lisenssi](https://i.creativecommons.org/l/by/4.0/88x31.png)
-
-Digitraffic, jonka tekijä on [Liikennevirasto](http://www.liikennevirasto.fi), on lisensoitu [Creative Commons Nimeä 4.0 Kansainvälinen -lisenssillä](http://creativecommons.org/licenses/by/4.0/).
-Tämän lisenssin antamia oikeuksia laajempia lupia voi olla saatavilla osoitteessa [http://www.liikennevirasto.fi](http://www.liikennevirasto.fi).
 
 
