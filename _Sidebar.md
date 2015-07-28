@@ -3,7 +3,7 @@
 *  [Palvelukuvaus](Palvelukuvaus)
 
 *  [Rajapinnat](rajapinnat)
-    * [Ajantasaiset sujuvuustiedot](trafficfluency)
+    * [Ajantasaiset sujuvuustiedot](Ajantasaiset sujuvuustiedot)
     * [Ajantasaiset matka-aikatiedot](journeytime)
     * [Edellisen päivän sujuvuuden historiatiedot](daydata)
     * [Edellisen päivän 12 viikon sujuvuustiedot](averagedaydata)
@@ -11,7 +11,7 @@
     * [Ajantasaiset vapaat nopeudet](freeflowspeeds)
     * [Tiesääasemien ajantasaiset mittaustiedot](roadweather)
     * [Tieasemien tilatiedot](roadstationstatuses)
-    * [Kelikameroiden esiasetukset](camerapresets)
+    * [Kelikameroiden esiasetukset](Kelikameroiden esiasetukset)
     * [Tiejaksojen keliennusteet](roadconditions)
     * [Liikenteen häiriötiedot](trafficdisorders)
 
