@@ -17,8 +17,6 @@
 
 *  [Yhteystiedot](yhteystiedot)
 
-*  [Kokeile rajapintaa](soapui)
-
 
 **In English**
 
