@@ -39,9 +39,3 @@ viestin sisältö muuttuu.
 *  **freeflowspeed1** vapaa nopeus suuntaan 1
 
 *  **freeflowspeed2** vapaa nopeus suuntaan 2
-
-----
-
-
-
-{{fbc>}}
