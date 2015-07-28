@@ -7,7 +7,7 @@
     * [Ajantasaiset matka-aikatiedot](journeytime)
     * [Edellisen päivän sujuvuuden historiatiedot](daydata)
     * [Edellisen päivän 12 viikon sujuvuustiedot](averagedaydata)
-    * [Ajantasaiset LAM-mittaustiedot](lamdata)
+    * [Ajantasaiset LAM-mittaustiedot](Ajantasaiset LAM mittaustiedot)
     * [Ajantasaiset vapaat nopeudet](freeflowspeeds)
     * [Tiesääasemien ajantasaiset mittaustiedot](roadweather)
     * [Tieasemien tilatiedot](roadstationstatuses)
