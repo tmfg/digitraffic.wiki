@@ -6,7 +6,7 @@ löytyvät. Kuvan osoite muodostuu baseurl:sta, presetid:stä ja .jpg -tiedostop
 
 **Esimerkki**
 
-   http://tie.digitraffic.fi/weathercam/C0150201.jpg
+    http://tie.digitraffic.fi/weathercam/C0150201.jpg
 
 
 
@@ -15,24 +15,9 @@ muutuneet. Käytännössä esiasetukset eivät vaihdu kovinkaan usein. Varsinais
 kelikamerakuvat päivittyvät yleensä **10-20 minuutin välein**.
 
 
-WSDL: http://tie.digitraffic.fi/services/cameraPresets?wsdl
+    WSDL: http://tie.digitraffic.fi/services/cameraPresets?wsdl
 
-IF: http://tie.digitraffic.fi/services/cameraPresets
-`
-
-{{:kelikamerat_digitraficiin_2015_01_27.xlsx|Kelikameroiden staattiset tiedot (XLSX)}}
-päivitetty 4.3.2015
-
-`<del>`{{:meta_rwcameras_2015_01_14.xlsx|Kelikameroiden staattiset tiedot (XLSX)}}
-päivitetty 14.01.2015`</del>`
-
-`<del>`{{:meta_rwcameras_2014_09_24.xlsx|Kelikameroiden staattiset tiedot (XLSX)}}
-päivitetty 24.09.2014`</del>`
-
-** HUOM! Koordinaatit ETRS89 (~WGS84)**
-
-`</WRAP>`
-
+    IF: http://tie.digitraffic.fi/services/cameraPresets
 
 
 ### Viestin kenttien selitykset:
@@ -62,9 +47,3 @@ päivitetty 24.09.2014`</del>`
 *  **nearestroadstationid** Lähimmän tieaseman tunniste 
 
 *  **piclastmodified** kuvan edellisen päivityksen aikaleima sekä UTC että paikallisessa ajassa
-
-----
-
-
-
-{{fbc>}}
