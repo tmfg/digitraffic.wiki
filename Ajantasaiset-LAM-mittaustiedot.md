@@ -7,36 +7,13 @@ Viesti päivitetään, kun Liikenneviraston palvelimelta saadaan uudet LAM –as
 Tyypillisesti siis **kerran 5 minuutissa.**
 
 
-`<WRAP left round info 80%>`
+    WSDL: http://tie.digitraffic.fi/services/lamData?wsdl 
 
-**OpenDigitraffic**
-
-WSDL: http://open.digitraffic.fi/services/lamData?wsdl
-
-IF: http://open.digitraffic.fi/services/lamData
-
-`</WRAP>`
-
-`<WRAP left round info 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/lamData?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/lamData
-
-`</WRAP>`
+    IF: http://tie.digitraffic.fi/services/lamData
 
 
 
 
-`<WRAP left round download 100%>`
-{{:meta_traffic_stations_2014_09_23.xlsx|LAM-pisteiden staattiset tiedot (XLSX)}} päivitetty: 24.9.2014
-
-`<del>`{{:meta_traffic_stations_2014.xls|LAM-pisteiden staattiset tiedot (XLS)}}`</del>`
-päivitetty: 26.6.2014
-
-`</WRAP>`
 
 ### Viestin kenttien selitykset:
 
