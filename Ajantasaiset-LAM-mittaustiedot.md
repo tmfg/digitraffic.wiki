@@ -1,5 +1,3 @@
-# Ajantasaiset LAM-mittaustiedot
-
 Viesti sisältää LAM –asemien mittaustiedot.
 
 Viestissä on kullekin LAM-asemalle liikennemäärä molempiin suuntiin, ja mitattu 
