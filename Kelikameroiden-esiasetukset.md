@@ -1,8 +1,5 @@
-# Kelikameroiden esiasetukset
-
 Viesti sisältää kaikkien julkisten kelikameroiden tiedot ja osoitteen mistä kelikamerakuvat 
 löytyvät. Kuvan osoite muodostuu baseurl:sta, presetid:stä ja .jpg -tiedostopäätteestä. 
-
 
 **Esimerkki**
 
