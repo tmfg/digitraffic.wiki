@@ -1,6 +1,3 @@
-# Edellisen päivän sujuvuuden historiatiedot
-
-`<WRAP center round important 100%>`
 
 **Digitraffic -tiedote 23.6.2014:** Matka-aikatietopalvelu uudistuu
 
@@ -17,7 +14,7 @@ Uusi matka-aikatietopalvelu avataan tiedon hyödyntäjille vuoden 2015 alkupuole
 Osa pääkaupunkiseudun vanhoista matka-aikalinkeistä on otettu uudelleen käyttöön Digitraffic -palvelussa. Kyseiset linkit jatkavat tiedon tuottamista myös jatkossa uuden matka-aikatietopalvelun tuottamien tietojen ohella. Ns. PKS-järjestelmän matka-aikalinkit ovat linkkinumeroiltaan 1-3 numeroisia (alle 1000).
 
 
-`</WRAP>`
+
 Viesti sisältää kullekin linkille edellisen vuorokauden mediaanitiedot: matka-ajan, 
 keskinopeuden ja sujuvuusluokan. Viesti sisältää kullekin linkille kaikki edellisen 
 vuorokauden 5 minuutin mediaanit, eli maksimissaan 1440 kappaletta per linkki.
@@ -25,29 +22,14 @@ vuorokauden 5 minuutin mediaanit, eli maksimissaan 1440 kappaletta per linkki.
 Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa. Päivitetty viesti on haettavissa 
 02:30 Suomen aikaa.
 
-Viestin suuresta koosta johtuen viestiä ei saa (tarpeettomasti, kun **päivitys on kerran 
+Viestin suuresta koosta johtuen viestiä ei kannata (tarpeettomasti, kun **päivitys on kerran 
 vuorokaudessa**) hakea toistuvasti samana päivänä.
 
-`<WRAP left round alert 80%>`
-
-**OpenDigitraffic**
-
-Rajattu avoimen käyttöoikeuden ulkopuolelle. Rajapintaan ei pääsyä.
-
-Käyttäjä voi itse muodostaa historiatiedot.
-
-`</WRAP>`
-
-`<WRAP left round info 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/dayData?wsdl
 
 
-IF: http://stp.gofore.com/sujuvuus/ws/dayData
+    WSDL: http://tie.digitraffic.fi/services/dayData?wsdl
 
-`</WRAP>`
+    IF: http://tie.digitraffic.fi/services/dayData
 
 
 
@@ -83,9 +65,3 @@ IF: http://stp.gofore.com/sujuvuus/ws/dayData
     * **-1** = havaintojen lukumäärä ei tiedossa
 
 
-
-----
-
-
-
-{{fbc>}}
