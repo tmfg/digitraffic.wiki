@@ -27,31 +27,19 @@ pitempi.
 rajattu avoimen käyttöoikeuden ulkopuolelle. Rajapintaan ei pääsyä.
 
 Vastaava, mutta laajempi sisältö tarjolla rajapinnasta: [Ajantasaiset sujuvuustiedot](trafficfluency)
-`</WRAP>`
 
-`<WRAP left round info 80%>`
+    WSDL: http://tie.digitraffic.fi/services/journeyTime?wsdl
 
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/journeyTime?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/journeyTime
-`</WRAP>`
+    IF: http://tie.digitraffic.fi/services/journeyTime
 
 
 
-
-`<WRAP left round download 100%>`
 {{http://www.infotripla.fi/digitraffic/docs/LocationData.XML|Matka-aikalinkkien staattinen tieto (XML)}}
-`</WRAP>`
 
-`<WRAP left round download 100%>`
 {{http://www.infotripla.fi/digitraffic/docs/staticinformation.xsd|Staattisen tiedon skeemakuvaus (XSD)}}
-`</WRAP>`
 
-`<WRAP left round download 100%>`
 {{:linkkiverkosto.pdf|Matka-aikalinkkiverkoston yleiskuvaus karttapohjalla (PDF)}}
-`</WRAP>`
+
 
 
 ### Viestin kenttien selitykset:
