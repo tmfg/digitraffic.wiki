@@ -1,5 +1,7 @@
 # Digitraffic
 
+> 28.7.2015: Tällä sivustolla ilmoitetut rajapintaosoitteet eivät ole vielä käytössä.
+
 [Digitraffic in English](start_en)
 
 Digitraffic on [Liikenneviraston](http://www.liikennevirasto.fi) keräämien liikennetietojen avoimen datan jakelukanava. Tällä hetkellä Digitraffic tarjoaa sekä tie- että rautatieliikenteen tietoja. Tulevaisuudessa palvelua laajennetaan meriliikenteen tiedoilla.
