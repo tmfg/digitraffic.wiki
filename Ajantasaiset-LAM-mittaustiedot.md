@@ -35,9 +35,3 @@ Tyypillisesti siis **kerran 5 minuutissa.**
 
 *  **averagespeed2** keskinopeus suuntaan 2
 
-
-----
-
-
-
-{{fbc>}}
