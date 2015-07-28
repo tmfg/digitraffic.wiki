@@ -1,5 +1,3 @@
-# Digitraffic
-
 [Digitraffic in English](start_en)
 
 Digitraffic on [Liikenneviraston](http://www.liikennevirasto.fi) keräämien liikennetietojen avoimen datan jakelukanava. Tällä hetkellä Digitraffic tarjoaa sekä tie- että rautatieliikenteen tietoja. Tulevaisuudessa palvelua laajennetaan meriliikenteen tiedoilla.
