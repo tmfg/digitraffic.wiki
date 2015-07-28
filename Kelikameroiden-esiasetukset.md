@@ -4,15 +4,9 @@ Viesti sisältää kaikkien julkisten kelikameroiden tiedot ja osoitteen mistä 
 löytyvät. Kuvan osoite muodostuu baseurl:sta, presetid:stä ja .jpg -tiedostopäätteestä. 
 
 
-`<WRAP left round tip 100%>`
-
 **Esimerkki**
 
-Open: http://open.digitraffic.fi/weathercam/C0150201.jpg
-
-Pro: http://stp2.gofore.com/weathercam/C0150201.jpg
-
-`</WRAP>`
+   http://tie.digitraffic.fi/weathercam/C0150201.jpg
 
 
 
@@ -20,27 +14,11 @@ Liikenneviraston palvelimelta tarkistetaan kahden minuutin välein, ovatko esias
 muutuneet. Käytännössä esiasetukset eivät vaihdu kovinkaan usein. Varsinaiset 
 kelikamerakuvat päivittyvät yleensä **10-20 minuutin välein**.
 
-`<WRAP left round box 80%>`
 
-**OpenDigitraffic**
+WSDL: http://tie.digitraffic.fi/services/cameraPresets?wsdl
 
-WSDL: http://open.digitraffic.fi/services/cameraPresets?wsdl
-
-IF: http://open.digitraffic.fi/services/cameraPresets
-`</WRAP>`
-
-`<WRAP left round box 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/cameraPresets?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/cameraPresets
-
-`</WRAP>`
-
-
-`<WRAP left round download 100%>`
+IF: http://tie.digitraffic.fi/services/cameraPresets
+`
 
 {{:kelikamerat_digitraficiin_2015_01_27.xlsx|Kelikameroiden staattiset tiedot (XLSX)}}
 päivitetty 4.3.2015
