@@ -1,16 +1,4 @@
 
-
-**Digitraffic -tiedote 23.6.2014:** Matka-aikatietopalvelu uudistuu
-
-Matka-aikatietopalvelu uudistuu kesän 2014 aikana. Nykyisestä kamerapohjaisesta järjestelmästä siirrytään mobiiliverkon seurantaan pohjautuvaan palveluun, jota täydennetään GPS-pohjaisella tiedolla.
-
-Uudistus aiheuttaa matka-aika- ja sujuvuustiedon tuotannossa katkoksen heinäkuun alusta alkaen. Uusi palvelu aloittaa toimintansa koekäyttövaiheella heinäkuun aikana. Tiedon hyödyntäminen Digitrafficin kautta säilyy pitkälti ennallaan, mutta voi vaatia pieniä muutoksia rajapintoja hyödyntävissä ohjelmissa. Käytännössä Muutokset tuovat mahdollisuuden välittää enemmän tiedon laatua kuvailevaa informaatiota. Uudistuksen yhteydessä matka-aikalinkkien verkko muuttuu. Uusi palvelu sisältää matka-aikalinkkejä huomattavasti nykyistä palvelua enemmän.
-
-**Päivitys tiedotteeseen - 24.11.2014**
-
-Uusi matka-aikatietopalvelu avataan tiedon hyödyntäjille vuoden 2015 alkupuolella.
-
-`</WRAP>`
 Viesti sisältää edelliselle vuorokaudelle laskettuja keskimääräisiä sujuvuustietoja. Tiedot on 
 laskettu 12 edellisen viikon tietojen perusteella. Esimerkiksi tiistaina viesti sisältää 
 maanantain sujuvuustiedot, jotka on laskettu 12 edellisen maanantain perusteella. 
