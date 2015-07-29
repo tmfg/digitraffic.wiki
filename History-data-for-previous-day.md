@@ -1,44 +1,14 @@
-#  History data for previous day
-
-`<WRAP center round important 100%>`
-Digitraffic -announcement 23.6.2014: Travel Time Service
-
-Finnish Transport Agency's Travel Time Service will be updated from existing camera based system to newer mobile network and GPS data based system.
-
-Because of this update, there will be a break in travel time and travel time related data delivery from Digitraffic to utilisers starting at end of this month (June). The new system will start with testing period in July. Travel time data will be available from Digitraffic interfaces as soon as possible after testing period with small changes to existing interface spesifications. 
-
-**Update - 10.2.2015**
-
-The new Travel Time Service is still not in use, but we have opened some older travel time links nearby city of Helsinki. You can find these links from ”Travel time links (static information) XML” -file by searching link numbers that are less than thousand. These links will be in production also in the future with the new Travel Time Service.
-`</WRAP>`
 The message contains for each link all the median data from the previous day: median travel time, average speed and fluency class. The message contains all the available medians for each link, so there are (at most) 1440 medians per each link.
 
 A batch process updates the messages once each day. The updated message is available at 02:30 Finnish time each night.
 
 Due to the large size of the message, it must not be retrieved more than once per each day.
 
-`<WRAP left round alert 80%>`
 
-**OpenDigitraffic**
+    WSDL: http://stp.gofore.com/sujuvuus/ws/journeyTime?wsdl
+    
+    IF: http://stp.gofore.com/sujuvuus/ws/journeyTime
 
-The interface does not have access. 
-
-User can constitute history data.
-
-`</WRAP>`
-
-`<WRAP left round info 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/journeyTime?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/journeyTime
-`</WRAP>`
-
-
-
-`<WRAP group>`
 
 `<WRAP third column>`
 `<WRAP left round download 100%>`
@@ -76,11 +46,3 @@ IF: http://stp.gofore.com/sujuvuus/ws/journeyTime
 *  **nobs** number of observations that were used to calculate the median journey time. 
     * **-1** unknown.
 
-
-----
-
-
-
-
-
-{{fbc>}}
