@@ -1,28 +1,13 @@
-# Current road weather station data
-
 The message contains the latest measurement data from road weather stations.
 
 The message contains, for each road weather station, the sensor values provided by the station.
 
 The message is updated when we receive new road weather station data from FTA’s server. Typically this is once per 5 minutes.
 
-`<WRAP left round box 80%>`
 
-**OpenDigitraffic**
-
-WSDL: http://open.digitraffic.fi/services/roadWeather?wsdl
-
-IF: http://open.digitraffic.fi/services/roadWeather
-`</WRAP>`
-
-`<WRAP left round box 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/roadWeather?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/roadWeather
-`</WRAP>`
+    WSDL: http://open.digitraffic.fi/services/roadWeather?wsdl
+    
+    IF: http://open.digitraffic.fi/services/roadWeather
 
 
 `<WRAP left round download 100%>`
@@ -169,9 +154,3 @@ updated: 3.7.2014
 
 *  **friction3number** sensor 181 (KITKA3_LUKU)
 
-
-----
-
-
-
-{{fbc>}}
