@@ -1,38 +1,21 @@
-# Traffic disorders
-
 The message contains the latest datex2 traffic disorders.
 
-`<WRAP left round important 100%>`
-
-**Pro and Open**:
 There are two web service operations to get the message.
 
 *  Operation that show the latest traffic disorder.
 
 *  Operation that shows the latest traffic disorders within n-minutes (max 100 minutes)
 
-`</WRAP>`
-
 
 New traffic disorders are fetched from FTA’s server every three minutes.
 
-`<WRAP left round box 80%>`
 
-**OpenDigitraffic**
 
-Contact to [service center](yhteystiedot_en) to use Pro -interface for free.
 
-`</WRAP>`
+    WSDL: http://stp.gofore.com/sujuvuus/ws/trafficDisorders?wsdl
+    
+    IF: http://stp.gofore.com/sujuvuus/ws/trafficDisorders
 
-`<WRAP left round box 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/trafficDisorders?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/trafficDisorders
-
-`</WRAP>`
 
 
 
@@ -52,5 +35,3 @@ IF: http://stp.gofore.com/sujuvuus/ws/trafficDisorders
 
 *  **d2LogicalModel** datex2 traffic disorder message.  
     * Whole structure can be found löytyy http://www.datex2.eu/
-
-{{fbc>}}
