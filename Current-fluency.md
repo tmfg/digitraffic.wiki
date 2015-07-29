@@ -1,17 +1,6 @@
-# Current fluency data
+# Current fluency
 
-`<WRAP center round important 100%>`
-Digitraffic -announcement 23.6.2014: Travel Time Service
 
-Finnish Transport Agency's Travel Time Service will be updated from existing camera based system to newer mobile network and GPS data based system.
-
-Because of this update, there will be a break in travel time and travel time related data delivery from Digitraffic to utilisers starting at end of this month (June). The new system will start with testing period in July. Travel time data will be available from Digitraffic interfaces as soon as possible after testing period with small changes to existing interface spesifications. 
-
-**Update - 10.2.2015**
-
-The new Travel Time Service is still not in use, but we have opened some older travel time links nearby city of Helsinki. You can find these links from "Travel time links (static information) XML" -file by searching link numbers that are less than thousand. These links will be in production also in the future with the new Travel Time Service.
-
-`</WRAP>`
 The message contains for each link the latest 5 minute median, corresponding average 
 speed, fluency class, and timestamp of the latest update.
 
@@ -19,28 +8,9 @@ The message is updates each time we receive new median data from MTP. Normally t
 is once per minute. If MTP does not send us new data, the message is not updated.
 
 
-`<WRAP left round info 80%>`
-
-**OpenDigitraffic**
-
-WSDL: http://open.digitraffic.fi/services/trafficFluency?wsdl
-
-IF: http://open.digitraffic.fi/services/trafficFluency
-
-`</WRAP>`
-
-`<WRAP left round info 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/trafficFluency?wsdl
-
-
-IF: http://stp.gofore.com/sujuvuus/ws/trafficFluency
-
-`</WRAP>`
-
-
+    WSDL: http://open.digitraffic.fi/services/trafficFluency?wsdl
+    
+    IF: http://open.digitraffic.fi/services/trafficFluency
 
 
 
@@ -83,10 +53,3 @@ IF: http://stp.gofore.com/sujuvuus/ws/trafficFluency
 *  **nobs** number of observations that were used to calculate the median journey time. 
     * **-1** = unknown
 
-
-
-----
-
-
-
-{{fbc>}}
