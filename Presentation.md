@@ -1,6 +1,3 @@
-# Presentation
-
-
 ## Data sources
 
 The data sources are the Travel Time System and the automatic measuring devices (LAM) of the Finnish Transport Agency, road weather stations, road surface pictures.
@@ -25,4 +22,4 @@ On Finland's roads are more than 350 road weather stations which are usually loc
 
 In Finland are four road traffic centers, which territories cover the whole country. The road traffic centers produces real-time traffic messages, co-operating with other authorities and combining the information of different data sources. The incident information will be published if the event has a significant effect on the traffic.
 
-Digitraffic -service is produced by Infotripla Ltd and Gofore Ltd
+Digitraffic -service is operated by the Finnish Transport Agency.
