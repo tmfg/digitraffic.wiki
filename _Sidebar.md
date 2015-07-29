@@ -22,9 +22,9 @@
 
 [Home](start_en)
 
-*  [Presentation](palvelukuvaus_en)
+*  [Presentation](Presentation)
 
-*  [Interfaces](rajapinnat_en)
+*  [APIs](APIs)
     * [Current fluency data](trafficfluency_en)
     * [Current journey times](journeytime_en)
     * [History data for previous day](daydata_en)
