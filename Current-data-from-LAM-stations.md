@@ -1,5 +1,3 @@
-# Current data from LAM stations
-
 The message contains the latest measurement data from LAM stations.
 
 The message contains, for each LAM station, traffic volume in both directions and average speed in both directions.
@@ -7,26 +5,11 @@ The message contains, for each LAM station, traffic volume in both directions an
 The message is updated when we receive new LAM station data from FTA’s server. Typically this is once per 5 minutes.
 
 
+    WSDL: http://open.digitraffic.fi/services/lamData?wsdl
+    
+    IF: http://open.digitraffic.fi/services/lamData
 
-`<WRAP left round info 80%>`
 
-**OpenDigitraffic**
-
-WSDL: http://open.digitraffic.fi/services/lamData?wsdl
-
-IF: http://open.digitraffic.fi/services/lamData
-
-`</WRAP>`
-
-`<WRAP left round info 80%>`
-
-**ProDigitraffic**
-
-WSDL: http://stp.gofore.com/sujuvuus/ws/lamData?wsdl
-
-IF: http://stp.gofore.com/sujuvuus/ws/lamData
-
-`</WRAP>`
 
 
 
@@ -60,11 +43,4 @@ updated: 26.6.2014
 *  **averagespeed1** average speed to direction 1
 
 *  **averagespeed2** average speed to direction 2
-
-
-
-----
-
-
-{{fbc>}}
 
