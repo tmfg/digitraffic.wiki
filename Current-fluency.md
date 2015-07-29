@@ -1,5 +1,3 @@
-# Current fluency
-
 
 The message contains for each link the latest 5 minute median, corresponding average 
 speed, fluency class, and timestamp of the latest update.
