@@ -1,6 +1,7 @@
 [Etusivu](Home)
 
 *  [Palvelukuvaus](Palvelukuvaus)
+*  [Metadata](https://github.com/finnishtransportagency/metadata)
 
 *  [Rajapinnat](rajapinnat)
     * [Ajantasaiset sujuvuustiedot](Ajantasaiset sujuvuustiedot)
@@ -23,6 +24,7 @@
 [Home](start_en)
 
 *  [Presentation](Presentation)
+*  [Metadata](https://github.com/finnishtransportagency/metadata)
 
 *  [APIs](APIs)
     * [Current fluency data](Current fluency data)
