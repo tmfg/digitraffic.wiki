@@ -1,3 +1,4 @@
+> Osa pääkaupunkiseudun vanhoista matka-aikalinkeistä on otettu uudelleen käyttöön Digitraffic -palvelussa. Kyseiset linkit jatkavat tiedon tuottamista myös jatkossa uuden matka-aikatietopalvelun tuottamien tietojen ohella. Ns. PKS-järjestelmän matka-aikalinkit ovat linkkinumeroiltaan 1-3 numeroisia (alle 1000).
 
 Viesti sisältää edelliselle vuorokaudelle laskettuja keskimääräisiä sujuvuustietoja. Tiedot on 
 laskettu 12 edellisen viikon tietojen perusteella. Esimerkiksi tiistaina viesti sisältää 
@@ -16,22 +17,6 @@ vuorokaudessa**) hakea toistuvasti samana päivänä.
     IF: http://tie.digitraffic.fi/services/dayData
 
 
-
-
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/LocationData.XML|Matka-aikalinkkien staattinen tieto (XML)}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/staticinformation.xsd|Staattisen tiedon skeemakuvaus (XSD)}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:linkkiverkosto.pdf|Matka-aikalinkkiverkoston yleiskuvaus karttapohjalla (PDF)}}
-`</WRAP>`
-
-
 ### Viestin kenttien selitykset:
 
 *  **timestamp** viestin edellisen päivityksen aikaleima sekä UTC että paikallisessa ajassa
@@ -48,9 +33,3 @@ vuorokaudessa**) hakea toistuvasti samana päivänä.
     * **sp** keskinopeus km/h
 
 
-
-
-
-
-
-{{fbc>}}
