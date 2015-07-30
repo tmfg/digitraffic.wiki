@@ -15,22 +15,6 @@ pitempi.
     IF: http://tie.digitraffic.fi/services/trafficFluency
 
 
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/LocationData.XML|Matka-aikalinkkien staattinen tieto (XML)}}
-`</WRAP>`
-
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/staticinformation.xsd|Staattisen tiedon skeemakuvaus (XSD)}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:linkkiverkosto.pdf|Matka-aikalinkkiverkoston yleiskuvaus karttapohjalla (PDF)}}
-`</WRAP>`
-
-
-
 ### Viestin kenttien selitykset:
 
 *  **timestamp** viestin edellisen päivityksen aikaleima sekä UTC että paikallisessa ajassa
