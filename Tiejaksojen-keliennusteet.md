@@ -8,19 +8,6 @@ http://keli.foreca.fi/digitraffic/Tiejaksokeli_XMLSchema_V1.0.5.xsd
     IF: http://tie.digitraffic.fi/services/roadConditions
 
 
-`<WRAP left round download 100%>`
-{{:tiejaksot.xlsx|Keliennusteiden tiejaksot (XLS)}}
-päivitetty: 13.7.2012
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:shapefiles_20120814.zip|Keliennusteiden tiejaksojen vektorit (shapefile), ZIP}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:weather_symbol.pdf|Keliennusteiden sääsymbolien selitteet (PDF)}}
-`</WRAP>`
-
 
 ### Viestin kenttien selitykset:
 
