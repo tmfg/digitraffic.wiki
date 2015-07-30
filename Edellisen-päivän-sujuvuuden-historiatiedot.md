@@ -12,25 +12,10 @@ Viestin suuresta koosta johtuen viestiä ei kannata (tarpeettomasti, kun **päiv
 vuorokaudessa**) hakea toistuvasti samana päivänä.
 
 
-
     WSDL: http://tie.digitraffic.fi/services/dayData?wsdl
 
     IF: http://tie.digitraffic.fi/services/dayData
 
-
-
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/LocationData.XML|Matka-aikalinkkien staattinen tieto (XML)}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/staticinformation.xsd|Staattisen tiedon skeemakuvaus (XSD)}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:linkkiverkosto.pdf|Matka-aikalinkkiverkoston yleiskuvaus karttapohjalla (PDF)}}
-`</WRAP>`
 
 
 ### Viestin kenttien selitykset:
