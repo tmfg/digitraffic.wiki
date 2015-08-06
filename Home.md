@@ -4,6 +4,8 @@
 
 > 6.8.2015: Digitraffic uudistuu, [lue tiedote](Digitraffic uudistuu syksyllä 2015)
 
+> 6.8.2015: Renewal of the Digitraffic service, [read more](Renewal of the road Digitraffic service during autumn 2015)
+
 [Digitraffic in English](start_en)
 
 Digitraffic on [Liikenneviraston](http://www.liikennevirasto.fi) keräämien liikennetietojen avoimen datan jakelukanava. Tällä hetkellä Digitraffic tarjoaa sekä tie- että rautatieliikenteen tietoja. Tulevaisuudessa palvelua laajennetaan meriliikenteen tiedoilla.
