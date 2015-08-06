@@ -20,7 +20,7 @@ Häiriötiedoterajapinnan toiminnallisuus tulee muuttumaan. Häiriötiedoterajap
 ### Aikataulu
 
 Alkuperäisen aikataulun mukaan uudistetun rajapinnan oli tarkoitus avautua testikäyttöön heinäkuussa 2015 ja vanhojen rajapintojen lopettaa toimintansa 31.8.2015. Uudistustyö on osoittautunut arvioitua haasteellisemmaksi ja vanhat rajapintaosoitteet jatkavat toimintaansa vielä syyskuun 2015 ajan.
-Ilmoitamme uusien rajapintaosoitteiden avautumisesta Google-keskusteluryhmässä ja Liikenneviraston www-sivuilla http://www.liikennevirasto.fi/avoindata
+Ilmoitamme uusien rajapintaosoitteiden avautumisesta [Google-keskusteluryhmässä](https://groups.google.com/forum/#!forum/roaddigitrafficfi) ja [Liikenneviraston www-sivuilla](http://www.liikennevirasto.fi/avoindata).
 Kannattaa myös tutustua uuden rajapinnan wiki-sivustoon: https://github.com/finnishtransportagency/digitraffic/wiki
 
  
