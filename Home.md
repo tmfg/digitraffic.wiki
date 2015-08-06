@@ -2,7 +2,7 @@
 
 > 28.7.2015: Tällä sivustolla ilmoitetut rajapintaosoitteet eivät ole vielä käytössä.
 
-> 6.8.2015: Digitraffic uudistuu, [lue tiedote}(Tieliikenteen Digitraffic uudistuu)
+> 6.8.2015: Digitraffic uudistuu, [lue tiedote](Tieliikenteen Digitraffic uudistuu)
 
 [Digitraffic in English](start_en)
 
