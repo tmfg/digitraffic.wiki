@@ -1,5 +1,7 @@
 # Digitraffic
 
+> 1.9.2015: The old Open and Pro Digitraffic services will continue to operate until 30.9.2015.
+
 > 28.7.2015: The API url's listed in this wiki are not operative yet.
 
 > 6.8.2015: Renewal of the Digitraffic service, [read more](Renewal of the road Digitraffic service during autumn 2015)
