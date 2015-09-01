@@ -1,5 +1,7 @@
 # Digitraffic
 
+> 1.9.2015: Vanha Digitraffic-palvelu (Pro- ja Open -palvelut) jatkaa toimintaansa 30.9.2015 saakka.
+
 > 28.7.2015: Tällä sivustolla ilmoitetut rajapintaosoitteet eivät ole vielä käytössä.
 
 > 6.8.2015: Digitraffic uudistuu, [lue tiedote](Digitraffic uudistuu syksyllä 2015)
