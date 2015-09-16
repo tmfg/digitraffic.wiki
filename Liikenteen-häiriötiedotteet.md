@@ -23,7 +23,7 @@ Liikennevirasto käyttää häiriötiedoterajapinnassa [muutettua Datex2.2.1-ske
 
 ### Datex 2.3 skeema 16.9.2015 alkaen
 
-iikennevirasto käyttää häiriötiedoterajapinnassa [Datex2 2.3 -skeemaa](https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd), joka on saatavissa osoitteesta
+Liikennevirasto käyttää häiriötiedoterajapinnassa [Datex2 2.3 -skeemaa](https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd), joka on saatavissa osoitteesta
 
     https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd
 
