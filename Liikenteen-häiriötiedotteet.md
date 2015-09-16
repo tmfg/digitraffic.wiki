@@ -15,11 +15,19 @@ Uudet häiriötiedotteet käydään hakemassa **kolmen minuutin** välein Liiken
     IF: http://tie.digitraffic.fi/services/trafficDisorders
 
 
-### Datex2.2.1 skeema
+### Datex2.2.1 skeema käytössä 16.9.2015 asti
 
 Liikennevirasto käyttää häiriötiedoterajapinnassa [muutettua Datex2.2.1-skeemaa](../../../metadata/blob/60298d76b0471e7486857f79672a67bffe643bc6/schema/DATEXIISchema_2_2_1_with_definitions_FI.xsd), joka on saatavissa osoitteesta
 
     https://github.com/finnishtransportagency/metadata/blob/60298d76b0471e7486857f79672a67bffe643bc6/schema/DATEXIISchema_2_2_1_with_definitions_FI.xsd
+
+### Datex 2.3 skeema 16.9.2015 alkaen
+
+iikennevirasto käyttää häiriötiedoterajapinnassa [Datex2 2.3 -skeemaa](https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd), joka on saatavissa osoitteesta
+
+    https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd
+
+
 
 ### Alert-C -pisteistö
 _TODO_
