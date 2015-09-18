@@ -3,7 +3,7 @@ löytyvät. Kuvan osoite muodostuu baseurl:sta, presetid:stä ja .jpg -tiedostop
 
 **Esimerkki**
 
-    http://tie.digitraffic.fi/weathercam/C0150201.jpg
+     http://open.digitraffic.fi/weathercam/C0150201.jpg
 
 
 
