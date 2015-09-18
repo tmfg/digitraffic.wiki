@@ -5,23 +5,14 @@ The message contains, for each LAM station, traffic volume in both directions an
 The message is updated when we receive new LAM station data from FTA’s server. Typically this is once per 5 minutes.
 
 
-    WSDL: http://open.digitraffic.fi/services/lamData?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/lamData?wsdl 
     
-    IF: http://open.digitraffic.fi/services/lamData
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/lamData
 
 
 
 
 
-
-`<WRAP left round download 100%>`
-{{:meta_traffic_stations_2014_09_23.xlsx|The static information of automatic measuring devices (XLSX)}}
-updated: 24.9.2014
-
-`<del>`{{:meta_traffic_stations_2014.xls|The static information of automatic measuring devices (XLS)}}`</del>`
-updated: 26.6.2014
-
-`</WRAP>`
 
 
 ### Elements:
