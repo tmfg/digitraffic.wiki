@@ -1,5 +1,7 @@
 # Digitraffic
 
+> 18.9.2015: The new API is now available for testing. Due to technical reasons we had to change the API addresses, s/services/sujuvuus\/ws/
+
 > 1.9.2015: The old Open and Pro Digitraffic services will continue to operate until 30.9.2015.
 
 > 28.7.2015: The API url's listed in this wiki are not operative yet.
