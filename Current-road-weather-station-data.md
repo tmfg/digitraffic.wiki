@@ -5,30 +5,11 @@ The message contains, for each road weather station, the sensor values provided 
 The message is updated when we receive new road weather station data from FTA’s server. Typically this is once per 5 minutes.
 
 
-    WSDL: http://open.digitraffic.fi/services/roadWeather?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather?wsdl
     
-    IF: http://open.digitraffic.fi/services/roadWeather
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather
 
 
-`<WRAP left round download 100%>`
-{{:meta_rws_stations_2014_09_23.xlsx|The static information of road weather station (XLSX)}}
-updated: 24.9.2014
-
-`<del>`{{:meta_rws_stations_2014.xls|The static information of road weather station (XLS)}}`</del>`
-updated: 26.6.2014
-
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:tiesaaasemien_anturit.xls|Available sensors of road weather station (XLS)}}
-updated: 3.7.2014
-
-`<del>`{{:meta_tarjottavat_anturit.xls|Available sensors of road weather station (XLS)}}`</del>`
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:meta_rws_sensors.pdf|Sensor descriptions of road weather station (PDF)}}
-`</WRAP>`
 ### Elements:
 
 
