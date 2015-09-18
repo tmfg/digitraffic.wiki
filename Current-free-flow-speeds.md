@@ -5,9 +5,9 @@ When a link or a LAM station changes from winter speed limits to summer speed li
 A batch process updates the messages once each day. The updated message is available at 03:30 Finnish time each night.
 
 
-    WSDL: http://open.digitraffic.fi/services/freeFlowSpeeds?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/freeFlowSpeeds?wsdl
     
-    IF: http://open.digitraffic.fi/services/freeFlowSpeeds
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/freeFlowSpeeds
 
 
 ### Elements:
