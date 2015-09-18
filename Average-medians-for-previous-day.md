@@ -8,21 +8,9 @@ Due to the large size of the message, it must not be retrieved more than once pe
 
 `
 
-    WSDL: http://stp.gofore.com/sujuvuus/ws/journeyTime?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/dayData?wsdl
     
-    IF: http://stp.gofore.com/sujuvuus/ws/journeyTime
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/LocationData.XML|Travel time links (static information) XML}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/staticinformation.xsd|Static information schema XSD}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:linkkiverkosto.pdf|Description of travel time link network on map (PDF)}}
-`</WRAP>`
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/dayData
 
 
 ### Elements:
