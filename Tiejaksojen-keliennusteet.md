@@ -3,9 +3,9 @@ Viesti sisältää tiejaksokohtaiset keliennusteet. Elementin **roadconditionsda
 http://keli.foreca.fi/digitraffic/Tiejaksokeli_XMLSchema_V1.0.5.xsd 
 
 
-    WSDL: http://tie.digitraffic.fi/services/roadConditions?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadConditions?wsdl
      
-    IF: http://tie.digitraffic.fi/services/roadConditions
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/roadConditions
 
 
 

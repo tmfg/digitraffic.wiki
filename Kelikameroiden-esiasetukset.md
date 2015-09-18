@@ -12,9 +12,9 @@ muutuneet. Käytännössä esiasetukset eivät vaihdu kovinkaan usein. Varsinais
 kelikamerakuvat päivittyvät yleensä **10-20 minuutin välein**.
 
 
-    WSDL: http://tie.digitraffic.fi/services/cameraPresets?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets?wsdl
 
-    IF: http://tie.digitraffic.fi/services/cameraPresets
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets
 
 
 ### Viestin kenttien selitykset:

@@ -12,9 +12,9 @@ Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa. Päivitetty viest
 03:00 Suomen aikaa. Viestin suuresta koosta johtuen viestiä ei saa (tarpeettomasti, kun **päivitys on kerran 
 vuorokaudessa**) hakea toistuvasti samana päivänä.
 
-    WSDL: http://tie.digitraffic.fi/services/dayData?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/dayData?wsdl
     
-    IF: http://tie.digitraffic.fi/services/dayData
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/dayData
 
 
 ### Viestin kenttien selitykset:

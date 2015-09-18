@@ -9,9 +9,9 @@ viestin sisältö muuttuu.
 03:30 Suomen aikaa.
 
 
-    WSDL: http://tie.digitraffic.fi/services/freeFlowSpeeds?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/freeFlowSpeeds?wsdl
     
-    IF: http://tie.digitraffic.fi/services/freeFlowSpeeds
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/freeFlowSpeeds
 
 
 ### Viestin kenttien selitykset:

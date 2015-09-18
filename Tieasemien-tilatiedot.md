@@ -5,9 +5,9 @@ Viesti päivitetään kun Liikenneviraston palvelimelta saadaan uudet tilatiedot
 siis **kerran 5 minuutissa**.
 
 
-    WSDL: http://tie.digitraffic.fi/services/roadStationStatuses?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses?wsdl
     
-    IF: http://tie.digitraffic.fi/services/roadStationStatuses
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
 
 
 

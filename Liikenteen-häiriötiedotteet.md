@@ -10,9 +10,9 @@ Häiriötiedoterajapintaan tehty kutsu ilman maxAge-elementtiä palauttaa viimei
 Uudet häiriötiedotteet käydään hakemassa **kolmen minuutin** välein Liikenneviraston palvelimelta.
 
 
-    WSDL: http://tie.digitraffic.fi/services/trafficDisorders?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders?wsdl
 
-    IF: http://tie.digitraffic.fi/services/trafficDisorders
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders
 
 
 ### Datex2.2.1 skeema käytössä 16.9.2015 asti

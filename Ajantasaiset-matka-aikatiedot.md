@@ -8,9 +8,9 @@ minuutissa.** Jos MTP ei lähetä uutta dataa normaalisti, viestin päivitysväl
 pitempi.
 
 
-    WSDL: http://tie.digitraffic.fi/services/journeyTime?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/journeyTime?wsdl
 
-    IF: http://tie.digitraffic.fi/services/journeyTime
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/journeyTime
 
 
 ### Viestin kenttien selitykset:

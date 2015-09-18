@@ -4,9 +4,9 @@ Viestissä on kullekin tiesääasemalle kyseisen aseman anturiarvot.
 
 Viesti päivitetään, kun Liikenneviraston palvelimelta saadaan uudet tiesääasemien tiedot, tyypillisesti siis kerran 5 minuutissa.
 
-    WSDL: http://tie.digitraffic.fi/services/roadWeather?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather?wsdl
 
-    IF: http://tie.digitraffic.fi/services/roadWeather
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather
 
 ### Viestin kenttien selitykset:
 
