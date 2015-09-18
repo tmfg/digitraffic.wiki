@@ -8,7 +8,7 @@ http://keli.foreca.fi/digitraffic/Tiejaksokeli_XMLSchema_V1.0.5.xsd
     IF: http://tie.digitraffic.fi/sujuvuus/ws/roadConditions
 
 
-### Viestin kenttien selitykset:
+### Elements:
 
 *  **timestamp** timestamp of the latest update of the message, both in UTC time zone and local (Finnish) time zone
 
