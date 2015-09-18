@@ -3,9 +3,9 @@ The message contains station data collection and sensor calculation status infor
 The message is updated when new data arrives from FTA's servers. Typically this occurs once per five minutes.
 
 
-    WSDL: http://open.digitraffic.fi/services/roadStationStatuses?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses?wsdl
     
-    IF: http://open.digitraffic.fi/services/roadStationStatuses
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
 
 
 
