@@ -1,5 +1,7 @@
 # Digitraffic
 
+> 18.9.2015: Uusi rajapinta on nyt testattavissa. Teknisistä syistä teimme vielä muutoksen rajapinnan osoitteistoon, s/services/sujuvuus\/ws/
+
 > 1.9.2015: Vanha Digitraffic-palvelu (Pro- ja Open -palvelut) jatkaa toimintaansa 30.9.2015 saakka.
 
 > 28.7.2015: Tällä sivustolla ilmoitetut rajapintaosoitteet eivät ole vielä käytössä.
