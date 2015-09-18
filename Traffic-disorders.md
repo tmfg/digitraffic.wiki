@@ -26,7 +26,7 @@ FTA uses [a modified Datex2.2.1-schema](../../../metadata/blob/60298d76b0471e748
 
 FTA uses [Datex2 2.3 -schema](https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd) for trafficDisorders. it's available at 
 
-   https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd
+    https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd
 
 
 ### Viestin kenttien selitykset:
