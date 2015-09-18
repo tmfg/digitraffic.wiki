@@ -6,23 +6,11 @@ The message is updates each time we receive new median data from MTP. Normally t
 is once per minute. If MTP does not send us new data, the message is not updated.
 
 
-    WSDL: http://open.digitraffic.fi/services/trafficFluency?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency?wsdl
     
-    IF: http://open.digitraffic.fi/services/trafficFluency
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency
 
 
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/LocationData.XML|Travel time links (static information) XML}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/staticinformation.xsd|Static information schema XSD}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:linkkiverkosto.pdf|Description of travel time link network on map (PDF)}}
-`</WRAP>`
 
 
 ### Elements:
