@@ -6,21 +6,10 @@ The message is updated each time we receive new median data from MTP. Normally t
 is once per minute. If MTP does not send us new data, the message is not updated.
 
 
-    WSDL: http://stp.gofore.com/sujuvuus/ws/journeyTime?wsdl
+    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/journeyTime?wsdl
     
-    IF: http://stp.gofore.com/sujuvuus/ws/journeyTime
+    IF: http://tie.digitraffic.fi/sujuvuus/ws/journeyTime
 
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/LocationData.XML|Travel time links (static information) XML}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{http://www.infotripla.fi/digitraffic/docs/staticinformation.xsd|Static information schema XSD}}
-`</WRAP>`
-
-`<WRAP left round download 100%>`
-{{:linkkiverkosto.pdf|Description of travel time link network on map (PDF)}}
-`</WRAP>`
 
 ### Elements:
 
