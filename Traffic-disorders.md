@@ -29,9 +29,9 @@ FTA uses [Datex2 2.3 -schema](https://raw.githubusercontent.com/finnishtransport
     https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd
 
 
-### Viestin kenttien selitykset:
+### Elements:
 
 *  **published** publish timestamp, both in UTC time zone and local (Finnish) time zone
 
 *  **d2LogicalModel** datex2 traffic disorder message.  
-    * Whole structure can be found löytyy http://www.datex2.eu/
+    * Whole structure can be found at http://www.datex2.eu/
