@@ -3,7 +3,27 @@ löytyvät. Kuvan osoite muodostuu baseurl:sta, presetid:stä ja .jpg -tiedostop
 
 **Esimerkki**
 
+Hae sivu http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets , vastaus näyttää esimerkiksi tältä:
+
+     <CameraPresetsResponse>
+        <timestamp>
+         <utc>2015-09-22T17:56:00Z</utc>
+         <localtime>2015-09-22T20:56:00+03:00</localtime>
+        </timestamp>
+      <baseurl>http://open.digitraffic.fi/weathercam/</baseurl>
+    <camerapresetsdata>
+       <camerapreset>
+          <cameraid>C01502</cameraid>
+          <presetid>C0150201</presetid>
+     ....
+
+Poimi vastauksesta baseurl ja haluamasi kameran presetid. Muodosta niistä ja .jpg -tiedostopäätteestä kokonainen URL: 
+
      http://open.digitraffic.fi/weathercam/C0150201.jpg
+
+Tällä osoitteella voit hakea kelikamerakuvan:
+
+![Kelikamerakuva C0150201](http://open.digitraffic.fi/weathercam/C0150201.jpg).
 
 
 
