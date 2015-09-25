@@ -9,7 +9,7 @@ Fetch the page http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets, the API resp
          <utc>2015-09-22T17:56:00Z</utc>
          <localtime>2015-09-22T20:56:00+03:00</localtime>
         </timestamp>
-      <baseurl>http://open.digitraffic.fi/weathercam/</baseurl>
+      <baseurl>http://weathercam.digitraffic.fi/</baseurl>
     <camerapresetsdata>
        <camerapreset>
           <cameraid>C01502</cameraid>
@@ -18,11 +18,11 @@ Fetch the page http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets, the API resp
 
 Pick the baseurl and the presetid of the camera you want. Combine them with a .jpg -suffix to have a complete URL for a weathercam image:
 
-     http://open.digitraffic.fi/weathercam/C0150201.jpg
+     http://weathercam.digitraffic.fi/C0150201.jpg
 
 With this URL you can fetch the actual weathercam image:
 
-![Weathercam image C0150201](http://open.digitraffic.fi/weathercam/C0150201.jpg).
+![Weathercam image C0150201](http://weathercam.digitraffic.fi/C0150201.jpg).
 
 The camera presets are updated from FTA’s server every two minutes. The message itself doesn’t change very often. The camera pictures are usually updated every 10-20 minutes. 
 
