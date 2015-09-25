@@ -1,1 +1,1 @@
-The service has a public  [road.digitraffic.fi Google-group](https://groups.google.com/forum/#!forum/roaddigitrafficfi) for communication between developers, service administrators and Finnish transport agency.
+The service has a public  [road.digitraffic.fi Google-group](https://groups.google.com/forum/#!forum/roaddigitrafficfi) for communication between developers, service administrators and Finnish transport agency. The discussion in the forum is mostly in Finnish, but you're welcome to communicate in English too.
