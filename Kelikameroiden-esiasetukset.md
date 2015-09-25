@@ -10,7 +10,7 @@ Hae sivu http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets , vastaus n채ytt채�
          <utc>2015-09-22T17:56:00Z</utc>
          <localtime>2015-09-22T20:56:00+03:00</localtime>
         </timestamp>
-      <baseurl>http://open.digitraffic.fi/weathercam/</baseurl>
+      <baseurl>http://weathercam.digitraffic.fi/</baseurl>
     <camerapresetsdata>
        <camerapreset>
           <cameraid>C01502</cameraid>
@@ -19,11 +19,11 @@ Hae sivu http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets , vastaus n채ytt채�
 
 Poimi vastauksesta baseurl ja haluamasi kameran presetid. Muodosta niist채 ja .jpg -tiedostop채채tteest채 kokonainen URL: 
 
-     http://open.digitraffic.fi/weathercam/C0150201.jpg
+     http://weathercam.digitraffic.fi/C0150201.jpg
 
 T채ll채 osoitteella voit hakea kelikamerakuvan:
 
-![Kelikamerakuva C0150201](http://open.digitraffic.fi/weathercam/C0150201.jpg).
+![Kelikamerakuva C0150201](http://weathercam.digitraffic.fi/C0150201.jpg).
 
 
 
