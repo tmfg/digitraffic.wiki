@@ -1,5 +1,8 @@
 # Digitraffic
 
+> 7.10.2015 Digitrafficin lähdejärjestelmiin tehdään palvelinten muutostöitä torstaina 8.10 aamupäivällä. Arvioitu käyttökatkos on klo 08-12 ja koskee Tiesää ja LAM -mittausasemien dataa.
+Pahoittelemme muutostöistä aiheutuvaa katkosta palvelussa. 
+
 > 18.9.2015: Uusi rajapinta on nyt testattavissa. Teknisistä syistä teimme vielä muutoksen rajapinnan osoitteistoon, s/services/sujuvuus\/ws/
 
 > 1.9.2015: Vanha Digitraffic-palvelu (Pro- ja Open -palvelut) jatkaa toimintaansa 30.9.2015 saakka.
@@ -25,6 +28,5 @@ Digitraffic on avoimen datan palvelu. Kaiken palvelusta saatavan tiedon ja palve
 
 > Matka-aikatietopalvelu uudistuu. Nykyisestä kamerapohjaisesta järjestelmästä siirrytään mobiiliverkon seurantaan pohjautuvaan Sujuva-nimiseen palveluun, jota täydennetään GPS-pohjaisella tiedolla. Ennen uuden järjestelmän käyttöönottoa voimme tarjota sujuvuustietoa vain pääkaupunkiseudun tieverkolta. Uuden järjestelmän käyttöönotosta ja tarkemmasta aikataulusta tiedotetaan näillä sivuilla kun asia tulee ajankohtaiseksi.
 > Uudessa järjestelmässä tiedon hyödyntäminen Digitrafficin kautta säilyy pitkälti ennallaan, mutta voi vaatia pieniä muutoksia rajapintoja hyödyntävissä ohjelmissa. Käytännössä muutokset tuovat mahdollisuuden välittää enemmän tiedon laatua kuvailevaa informaatiota. Uudistuksen yhteydessä matka-aikalinkkien verkko muuttuu. Uusi palvelu sisältää matka-aikalinkkejä huomattavasti nykyistä palvelua enemmän.
-
 
 
