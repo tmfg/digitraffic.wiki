@@ -1,7 +1,7 @@
 # Digitraffic
 
-> 7.10.2015 Digitrafficin lähdejärjestelmiin tehdään palvelinten muutostöitä torstaina 8.10 aamupäivällä. Arvioitu käyttökatkos on klo 08-12 ja koskee Tiesää ja LAM -mittausasemien dataa.
-Pahoittelemme muutostöistä aiheutuvaa katkosta palvelussa.  
+> 7.10.2015 Digitrafficin lähdejärjestelmiin tehdään palvelinten muutostöitä torstaina 8.10 . Arvioitu käyttökatkos on klo 08-15 ja koskee Tiesää ja LAM -mittausasemien dataa.
+Pahoittelemme muutostöistä aiheutuvaa katkosta palvelussa.
 \- Digitraffic/ asiakastuki -
 
 > 18.9.2015: Uusi rajapinta on nyt testattavissa. Teknisistä syistä teimme vielä muutoksen rajapinnan osoitteistoon, s/services/sujuvuus\/ws/
