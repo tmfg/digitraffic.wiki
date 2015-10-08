@@ -1,6 +1,6 @@
 # Digitraffic
 
-> 7.10.2015 Digitraffic -interfaces will be updated 8th October. This will cause a short service break for road weather station data and LAM station data. Estimated service break will be at Thursday 8th October between 8am - 12am.  
+> 7.10.2015 Digitraffic -interfaces will be updated 8th October. This will cause a short service break for road weather station data and LAM station data. Estimated service break will be at Thursday 8th October between 8am - 3pm.  
 \-Digitraffic/ customer support-
 
 > 18.9.2015: The new API is now available for testing. Due to technical reasons we had to change the API addresses, s/services/sujuvuus\/ws/
