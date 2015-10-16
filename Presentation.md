@@ -2,7 +2,7 @@
 
 The data sources are the Travel Time System and the automatic measuring devices (LAM) of the Finnish Transport Agency, road weather stations, road surface pictures.
 
-Travel Time System collects data about vehicles travel times on certain road stretches (links). The data is gathered by camera technology and automatic licence plate recognisation (ALPR) method.map
+Travel Time System collects data about vehicles travel times on certain road stretches (links). The data is gathered by camera technology and automatic licence plate recognisation (ALPR) method.
 
 The automatic measuring devices collect data about traffic amounts and speeds by the induction loops embedded in the road surface.
 
