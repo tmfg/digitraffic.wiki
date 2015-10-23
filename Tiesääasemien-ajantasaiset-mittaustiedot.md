@@ -8,6 +8,9 @@ Viesti päivitetään, kun Liikenneviraston palvelimelta saadaan uudet tiesääa
 
     IF: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather
 
+Anturien kuvaukset: [https://github.com/finnishtransportagency/metadata/blob/master/docs/meta_rws_sensors.pdf](https://github.com/finnishtransportagency/metadata/blob/master/docs/meta_rws_sensors.pdf)
+
+
 ### Viestin kenttien selitykset:
 
 
