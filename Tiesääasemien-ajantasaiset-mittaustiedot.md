@@ -10,6 +10,7 @@ Viesti päivitetään, kun Liikenneviraston palvelimelta saadaan uudet tiesääa
 
 Anturien kuvaukset: [https://github.com/finnishtransportagency/metadata/blob/master/docs/meta_rws_sensors.pdf](https://github.com/finnishtransportagency/metadata/blob/master/docs/meta_rws_sensors.pdf)
 
+Huom: Anturien 27 ja 28 arvot 0-8 on dokumentoitu oheisessa pdf:ssä. Arvo 9 tarkoittaa "SOHJO".
 
 ### Viestin kenttien selitykset:
 
