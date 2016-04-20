@@ -1,4 +1,4 @@
-Viesti sisältää LAM –asemien mittaustiedot.
+Viesti sisältää LAM (Liikenteen Automaattinen Mittaus)–asemien mittaustiedot.
 
 Viestissä on kullekin LAM-asemalle liikennemäärä molempiin suuntiin, ja mitattu 
 keskinopeus molempiin suuntiin.
