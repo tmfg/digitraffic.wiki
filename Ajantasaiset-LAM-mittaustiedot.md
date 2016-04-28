@@ -27,11 +27,10 @@ Tyypillisesti siis **kerran 5 minuutissa.**
 
 *  **measurementtime** yksittäisen aseman tietojen päivityshetki UTC ja paikallisessa ajassa
 
-*  **trafficvolume1** 5 minuutin liikennemäärä suuntaan 1
+*  **trafficvolume1** 5 minuutin liikennemäärä suuntaan 1 (0 => 1-2 autoa/5 min, 5 -> 5-6 autoa / 5 min, jne.)
 
-*  **trafficvolume2** 5 minuutin liikennemäärä suuntaan 2
+*  **trafficvolume2** 5 minuutin liikennemäärä suuntaan 2 (0 => 1-2 autoa/5 min, 5 -> 5-6 autoa / 5 min, jne.)
 
 *  **averagespeed1** keskinopeus suuntaan 1
 
 *  **averagespeed2** keskinopeus suuntaan 2
-
