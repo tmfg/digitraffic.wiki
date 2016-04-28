@@ -27,11 +27,10 @@ The message is updated when we receive new LAM station data from FTA’s server.
 
 *  **measurementtime** timestamp of median calculation for this link, in UTC and Finnish time zones
 
-*  **trafficvolume1** traffic volume, in 5 minutes, to direction 1
+*  **trafficvolume1** traffic volume, in 5 minutes, to direction 1 (0 => 1-2 cars/5 min, 5 => 5-6 cars/5 min, and so on)
 
-*  **trafficvolume2** traffic volume, in 5 minutes, to direction 2
+*  **trafficvolume2** traffic volume, in 5 minutes, to direction 2 (0 => 1-2 cars/5 min, 5 => 5-6 cars/5 min, and so on)
 
 *  **averagespeed1** average speed to direction 1
 
 *  **averagespeed2** average speed to direction 2
-
