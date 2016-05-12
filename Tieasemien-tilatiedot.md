@@ -4,14 +4,13 @@ tila annetaan LAM-asemia lukuunottamatta kaikille asematyypeille.
 Viesti päivitetään kun Liikenneviraston palvelimelta saadaan uudet tilatiedot. Tyypillisesti 
 siis **kerran 5 minuutissa**.
 
+---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses?wsdl
     
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
+IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
 
-
-
-
+---
 
 ### Viestin kenttien selitykset:
 
