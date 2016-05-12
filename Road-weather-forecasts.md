@@ -2,11 +2,13 @@ The message contains weather forecasts for road parts. The element roadcondition
 
 http://keli.foreca.fi/digitraffic/Tiejaksokeli_XMLSchema_V1.0.5.xsd 
 
+---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadConditions?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadConditions?wsdl
     
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/roadConditions
+IF: http://tie.digitraffic.fi/sujuvuus/ws/roadConditions
 
+---
 
 ### Elements:
 
