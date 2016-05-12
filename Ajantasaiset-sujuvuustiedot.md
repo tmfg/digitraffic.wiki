@@ -11,9 +11,11 @@ minuutissa**. Jos MTP ei lähetä uutta dataa normaalisti, viestin päivitysväl
 pitempi.
 
 ---
+
 WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency?wsdl
 
 IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency
+
 ---
 
 ### Viestin kenttien selitykset:
