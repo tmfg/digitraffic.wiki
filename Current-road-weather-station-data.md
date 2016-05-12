@@ -4,10 +4,13 @@ The message contains, for each road weather station, the sensor values provided 
 
 The message is updated when we receive new road weather station data from FTA’s server. Typically this is once per 5 minutes.
 
+---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather?wsdl
     
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather
+IF: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather
+
+---
 
 Sensor descriptions: [https://github.com/finnishtransportagency/metadata/blob/master/docs/meta_rws_sensors.pdf](https://github.com/finnishtransportagency/metadata/blob/master/docs/meta_rws_sensors.pdf)
 
@@ -135,4 +138,3 @@ Sensor descriptions: [https://github.com/finnishtransportagency/metadata/blob/ma
 *  **iceamount3** sensor 179 (JAAN_MAARA3)
 
 *  **friction3number** sensor 181 (KITKA3_LUKU)
-
