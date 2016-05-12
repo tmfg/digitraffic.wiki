@@ -11,12 +11,13 @@ Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa. Päivitetty viest
 Viestin suuresta koosta johtuen viestiä ei kannata (tarpeettomasti, kun **päivitys on kerran 
 vuorokaudessa**) hakea toistuvasti samana päivänä.
 
+---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/dayData?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/dayData?wsdl
 
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/dayData
+IF: http://tie.digitraffic.fi/sujuvuus/ws/dayData
 
-
+---
 
 ### Viestin kenttien selitykset:
 
@@ -34,5 +35,4 @@ vuorokaudessa**) hakea toistuvasti samana päivänä.
 
 *  **nobs** monestako yksittäisestä havainnosta mediaani on laskettu. 
     * **-1** = havaintojen lukumäärä ei tiedossa
-
 
