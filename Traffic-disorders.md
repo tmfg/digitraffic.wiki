@@ -29,6 +29,9 @@ FTA uses [Datex2 2.3 -schema](https://raw.githubusercontent.com/finnishtransport
 
 https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd
 
+### Alert-C Event list
+
+http://www.liikennevirasto.fi/web/en/open-data/materials/tmc-location-data
 
 ### Elements:
 
