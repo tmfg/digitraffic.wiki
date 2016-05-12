@@ -10,9 +10,9 @@ Due to the large size of the message, it must not be retrieved more than once pe
 
 ---
 
-WSDL: (http://tie.digitraffic.fi/sujuvuus/ws/averageDayData?wsdl)
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/averageDayData?wsdl
     
-IF: (http://tie.digitraffic.fi/sujuvuus/ws/averageDayData)
+IF: http://tie.digitraffic.fi/sujuvuus/ws/averageDayData
 
 ---
 
