@@ -1,3 +1,5 @@
+`Huom! tämä rajapinta ei ole tällä hetkellä käytössä!`
+
 > Osa pääkaupunkiseudun vanhoista matka-aikalinkeistä on otettu uudelleen käyttöön Digitraffic -palvelussa. Kyseiset linkit jatkavat tiedon tuottamista myös jatkossa uuden matka-aikatietopalvelun tuottamien tietojen ohella. Ns. PKS-järjestelmän matka-aikalinkit ovat linkkinumeroiltaan 1-3 numeroisia (alle 1000).
 
 Viesti sisältää edelliselle vuorokaudelle laskettuja keskimääräisiä sujuvuustietoja. Tiedot on 
