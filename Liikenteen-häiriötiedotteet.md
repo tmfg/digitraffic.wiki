@@ -14,6 +14,7 @@ Uudet häiriötiedotteet käydään hakemassa **kolmen minuutin** välein Liiken
 WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders?wsdl
 
 IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders
+
 ---
 
 ### Datex2.2.1 skeema käytössä 16.9.2015 asti
