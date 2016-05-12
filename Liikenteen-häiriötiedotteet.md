@@ -31,10 +31,8 @@ https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/
 
 
 ### Alert-C -pisteistö
-_TODO_
 
-{{:alertc.pdf|Ohje Alert-C -pisteistön käytöstä}}
-
+http://www.liikennevirasto.fi/avoindata/tietoaineistot/tmc-paikannusnimisto
 
 ### Viestin kenttien selitykset:
 
