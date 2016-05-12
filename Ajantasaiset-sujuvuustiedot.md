@@ -10,10 +10,11 @@ Viesti päivitetään aina kun uutta mediaanidataa on vastaanotettu MTP:stä, el
 minuutissa**. Jos MTP ei lähetä uutta dataa normaalisti, viestin päivitysväli on vastaavasti 
 pitempi.
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency?wsdl
+---
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency?wsdl
 
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency
-
+IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency
+---
 
 ### Viestin kenttien selitykset:
 
