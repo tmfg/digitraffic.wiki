@@ -6,14 +6,13 @@ keskinopeus molempiin suuntiin.
 Viesti päivitetään, kun Liikenneviraston palvelimelta saadaan uudet LAM –asemien tiedot. 
 Tyypillisesti siis **kerran 5 minuutissa.**
 
+---
 
     WSDL: http://tie.digitraffic.fi/sujuvuus/ws/lamData?wsdl 
 
     IF: http://tie.digitraffic.fi/sujuvuus/ws/lamData
 
-
-
-
+---
 
 ### Viestin kenttien selitykset:
 
