@@ -5,11 +5,13 @@ median.
 The message is updated each time we receive new median data from MTP. Normally this 
 is once per minute. If MTP does not send us new data, the message is not updated.
 
+---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/journeyTime?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/journeyTime?wsdl
     
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/journeyTime
+IF: http://tie.digitraffic.fi/sujuvuus/ws/journeyTime
 
+---
 
 ### Elements:
 
@@ -27,4 +29,3 @@ is once per minute. If MTP does not send us new data, the message is not updated
 
 *  **nobs** number of observations that were used to calculate the median journey time. 
     * **-1** unknown.
-
