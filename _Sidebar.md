@@ -7,6 +7,7 @@
     * [Ajantasaiset sujuvuustiedot](Ajantasaiset sujuvuustiedot)
     * [Ajantasaiset matka-aikatiedot](Ajantasaiset matka aikatiedot)
     * [Edellisen päivän sujuvuuden historiatiedot](Edellisen päivän sujuvuuden historiatiedot)
+    * [Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot (Huom! Tämä rajapinta ei ole tällä hetkellä käytössä!)] (Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot (Huom! Tämä rajapinta ei ole tällä hetkellä käytössä!))
     * [Edellisen päivän 12 viikon sujuvuustiedot](Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot) (Huom! Tämä rajapinta ei ole tällä hetkellä käytössä!)
     * [Ajantasaiset LAM-mittaustiedot](Ajantasaiset LAM mittaustiedot)
     * [Ajantasaiset vapaat nopeudet](Ajantasaiset vapaat nopeudet)
