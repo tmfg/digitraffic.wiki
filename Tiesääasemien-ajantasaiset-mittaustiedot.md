@@ -4,9 +4,13 @@ Viestissä on kullekin tiesääasemalle kyseisen aseman anturiarvot.
 
 Viesti päivitetään, kun Liikenneviraston palvelimelta saadaan uudet tiesääasemien tiedot, tyypillisesti siis kerran 5 minuutissa.
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather?wsdl
+---
 
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather?wsdl
+
+IF: http://tie.digitraffic.fi/sujuvuus/ws/roadWeather
+
+---
 
 Anturien kuvaukset: [https://github.com/finnishtransportagency/metadata/blob/master/docs/meta_rws_sensors.pdf](https://github.com/finnishtransportagency/metadata/blob/master/docs/meta_rws_sensors.pdf)
 
@@ -137,4 +141,3 @@ Huom: Anturien 27 ja 28 arvot 0-8 on dokumentoitu oheisessa pdf:ssä. Arvo 9 tar
 *  **iceamount3** anturi 179 (JAAN_MAARA3)
 
 *  **friction3number** anturi 181 (KITKA3_LUKU)
-
