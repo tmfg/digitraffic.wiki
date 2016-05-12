@@ -14,10 +14,13 @@ Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa. Päivitetty viest
 03:00 Suomen aikaa. Viestin suuresta koosta johtuen viestiä ei saa (tarpeettomasti, kun **päivitys on kerran 
 vuorokaudessa**) hakea toistuvasti samana päivänä.
 
+---
+
 WSDL: (http://tie.digitraffic.fi/sujuvuus/ws/averageDayData?wsdl)
     
 IF: (http://tie.digitraffic.fi/sujuvuus/ws/averageDayData)
 
+---
 
 ### Viestin kenttien selitykset:
 
@@ -33,4 +36,3 @@ IF: (http://tie.digitraffic.fi/sujuvuus/ws/averageDayData)
     * **m** minuutin indeksi vuorokauden sisällä. 0 = 00:00, 60 = 01:00, 1439 = 23:59
     * **tt** 5 minuutin mediaanimatka-aika sekunneissa 
     * **sp** keskinopeus km/h
-
