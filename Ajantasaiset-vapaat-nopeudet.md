@@ -8,11 +8,13 @@ viestin sisältö muuttuu.
 **Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa**. Päivitetty viesti on haettavissa 
 03:30 Suomen aikaa.
 
+---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/freeFlowSpeeds?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/freeFlowSpeeds?wsdl
     
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/freeFlowSpeeds
+IF: http://tie.digitraffic.fi/sujuvuus/ws/freeFlowSpeeds
 
+---
 
 ### Viestin kenttien selitykset:
 
