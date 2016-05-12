@@ -18,7 +18,11 @@ Fetch the page http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets, the API resp
 
 Pick the baseurl and the presetid of the camera you want. Combine them with a .jpg -suffix to have a complete URL for a weathercam image:
 
-     http://weathercam.digitraffic.fi/C0150201.jpg
+---
+
+http://weathercam.digitraffic.fi/C0150201.jpg
+
+---
 
 With this URL you can fetch the actual weathercam image:
 
@@ -26,10 +30,13 @@ With this URL you can fetch the actual weathercam image:
 
 The camera presets are updated from FTA’s server every two minutes. The message itself doesn’t change very often. The camera pictures are usually updated every 10-20 minutes. 
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets?wsdl
+---
 
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets?wsdl
 
+IF: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets
+
+---
 
 ### Elements:
 
@@ -58,5 +65,4 @@ The camera presets are updated from FTA’s server every two minutes. The messag
 *  **nearestroadstationid** id of the nearest road station 
 
 *  **piclastmodified** last modified date of camera picture, both in UTC time zone and local (Finnish) time zone
-
 
