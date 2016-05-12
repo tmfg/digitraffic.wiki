@@ -4,10 +4,13 @@ A batch process updates the messages once each day. The updated message is avail
 
 Due to the large size of the message, it must not be retrieved more than once per each day.
 
+---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/dayData?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/dayData?wsdl
     
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/dayData
+IF: http://tie.digitraffic.fi/sujuvuus/ws/dayData
+
+---
 
 ### Elements:
 
@@ -25,4 +28,3 @@ Due to the large size of the message, it must not be retrieved more than once pe
 
 *  **nobs** number of observations that were used to calculate the median journey time. 
     * **-1** unknown.
-
