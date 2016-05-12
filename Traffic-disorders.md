@@ -19,7 +19,7 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders
 
 ### Datex2.2.1 schema in use until 16.9.2015
 
-FTA uses [a modified Datex2.2.1-schema](../../../metadata/blob/60298d76b0471e7486857f79672a67bffe643bc6/schema/DATEXIISchema_2_2_1_with_definitions_FI.xsd), which is available at
+FTA uses a modified [Datex2.2.1-schema](../../../metadata/blob/60298d76b0471e7486857f79672a67bffe643bc6/schema/DATEXIISchema_2_2_1_with_definitions_FI.xsd), which is available at
 
 https://github.com/finnishtransportagency/metadata/blob/60298d76b0471e7486857f79672a67bffe643bc6/schema/DATEXIISchema_2_2_1_with_definitions_FI.xsd
 
