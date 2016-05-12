@@ -5,12 +5,13 @@ speed, fluency class, and timestamp of the latest update.
 The message is updates each time we receive new median data from MTP. Normally this 
 is once per minute. If MTP does not send us new data, the message is not updated.
 
+---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency?wsdl
     
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency
+IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency
 
-
+---
 
 
 ### Elements:
