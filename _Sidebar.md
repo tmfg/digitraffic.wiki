@@ -30,7 +30,7 @@
     * [Current fluency data](Current fluency data)
     * [Current journey times](Current journey times)
     * [History data for previous day](History data for previous day)
-    * [Average medians for previous day](Average medians for previous day)
+    * [Average medians for previous day (NB! This API is not currently in use!)](Average medians for previous day (NB! This API is not currently in use!))
     * [Current data from LAM stations](Current data from LAM stations)
     * [Current free flow speeds](Current free flow speeds)
     * [Current road weather station data](Current road weather station data)
