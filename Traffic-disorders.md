@@ -9,24 +9,25 @@ There are two web service operations to get the message.
 
 New traffic disorders are fetched from FTA’s server every three minutes.
 
+---
 
-
-
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders?wsdl
     
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders
+IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders
+
+---
 
 ### Datex2.2.1 schema in use until 16.9.2015
 
 FTA uses [a modified Datex2.2.1-schema](../../../metadata/blob/60298d76b0471e7486857f79672a67bffe643bc6/schema/DATEXIISchema_2_2_1_with_definitions_FI.xsd), which is available at
 
-    https://github.com/finnishtransportagency/metadata/blob/60298d76b0471e7486857f79672a67bffe643bc6/schema/DATEXIISchema_2_2_1_with_definitions_FI.xsd
+https://github.com/finnishtransportagency/metadata/blob/60298d76b0471e7486857f79672a67bffe643bc6/schema/DATEXIISchema_2_2_1_with_definitions_FI.xsd
 
 ### Datex 2.3 schema in use starting 16.9.2015
 
 FTA uses [Datex2 2.3 -schema](https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd) for trafficDisorders. it's available at 
 
-    https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd
+https://raw.githubusercontent.com/finnishtransportagency/metadata/master/schema/DATEXIISchema_2_2_3_with_definitions.xsd
 
 
 ### Elements:
