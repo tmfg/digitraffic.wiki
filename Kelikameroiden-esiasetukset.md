@@ -31,11 +31,13 @@ Liikenneviraston palvelimelta tarkistetaan kahden minuutin välein, ovatko esias
 muutuneet. Käytännössä esiasetukset eivät vaihdu kovinkaan usein. Varsinaiset 
 kelikamerakuvat päivittyvät yleensä **10-20 minuutin välein**.
 
+---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets?wsdl
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets?wsdl
 
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets
+IF: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets
 
+---
 
 ### Viestin kenttien selitykset:
 
