@@ -8,9 +8,9 @@ Tyypillisesti siis **kerran 5 minuutissa.**
 
 ---
 
-    WSDL: http://tie.digitraffic.fi/sujuvuus/ws/lamData?wsdl 
+WSDL: http://tie.digitraffic.fi/sujuvuus/ws/lamData?wsdl 
 
-    IF: http://tie.digitraffic.fi/sujuvuus/ws/lamData
+IF: http://tie.digitraffic.fi/sujuvuus/ws/lamData
 
 ---
 
