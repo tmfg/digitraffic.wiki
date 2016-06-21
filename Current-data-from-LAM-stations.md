@@ -30,7 +30,11 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/lamData
 
 *  **trafficvolume1** traffic volume, in 5 minutes, to direction 1 (0 => 1-2 cars/5 min, 5 => 5-6 cars/5 min, and so on)
 
+    1 = According to the road register address increasing direction. I.e. on the road 4 to Lahti, if we are in Korso.
+
 *  **trafficvolume2** traffic volume, in 5 minutes, to direction 2 (0 => 1-2 cars/5 min, 5 => 5-6 cars/5 min, and so on)
+
+    2 = According to the road register address decreasing direction. I.e. on the road 4 to Helsinki, if we are in Korso.
 
 *  **averagespeed1** average speed to direction 1
 
