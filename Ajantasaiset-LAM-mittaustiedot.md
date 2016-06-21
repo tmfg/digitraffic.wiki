@@ -26,9 +26,13 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/lamData
 
 *  **measurementtime** yksittäisen aseman tietojen päivityshetki UTC ja paikallisessa ajassa
 
-*  **trafficvolume1** 5 minuutin liikennemäärä suuntaan 1 (0 => 1-2 autoa/5 min, 5 => 5-6 autoa/5 min, jne.)
+*   **trafficvolume1** 5 minuutin liikennemäärä suuntaan 1 (0 => 1-2 autoa/5 min, 5 => 5-6 autoa/5 min, jne.)
 
-*  **trafficvolume2** 5 minuutin liikennemäärä suuntaan 2 (0 => 1-2 autoa/5 min, 5 => 5-6 autoa/5 min, jne.)
+    1 on tierekisteriosoitteen mukaan kasvavaan suuntaan. Siis 4-tiellä Lahteen, jos ollaan Korsossa.
+
+*   **trafficvolume2** 5 minuutin liikennemäärä suuntaan 2 (0 => 1-2 autoa/5 min, 5 => 5-6 autoa/5 min, jne.)
+
+    2 on tierekisteriosoitteen mukaan laskevaan suuntaan. Siis 4-tiellä Helsinkiin, jos ollaan edelleen Korsossa.
 
 *  **averagespeed1** keskinopeus suuntaan 1
 
