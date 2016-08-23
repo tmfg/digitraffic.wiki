@@ -3,7 +3,7 @@
 | Rajapinta                                                                    | url   |     | 
 | ---------                                                                    | ----   | ---    | 
 | Ajantasaiset sujuvuustiedot                                                  | http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency |  | 
-| Ajantasaiset matka-aikatiedot                                                | http://tie.digitraffic.fi/sujuvuus/ws//journeyTime     |  | 
+| Ajantasaiset matka-aikatiedot                                                | http://tie.digitraffic.fi/sujuvuus/ws/journeyTime     |  | 
 | Edellisen päivän sujuvuuden historiatiedot                                 | http://tie.digitraffic.fi/sujuvuus/ws/dayData     |  | 
 | Edellisen päivän 12 viikon keskimääräiset päivittäiset sujuvuustiedot | http://tie.digitraffic.fi/sujuvuus/ws/averageDayData     | EI KÄYTÖSSÄ | 
 | Ajantasaiset LAM-mittaustiedot                                               | http://tie.digitraffic.fi/sujuvuus/ws/lamData |  | 
