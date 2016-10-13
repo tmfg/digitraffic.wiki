@@ -3,7 +3,7 @@
 *  [Palvelukuvaus](Palvelukuvaus)
 *  [Metadata](https://github.com/finnishtransportagency/metadata)
 
-*  [Rajapinnat](rajapinnat.md)
+*  [Rajapinnat](Rajapinnat.md)
     * [Ajantasaiset sujuvuustiedot](Ajantasaiset sujuvuustiedot)
     * [Ajantasaiset matka-aikatiedot](Ajantasaiset matka aikatiedot)
     * [Edellisen päivän sujuvuuden historiatiedot](Edellisen päivän sujuvuuden historiatiedot)
