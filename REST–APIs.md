@@ -1,12 +1,11 @@
 # Data for Digitraffic services
 
-### Swagger API-documentation and sandbox of Digitraffic data APIs
-> [http://tie.digitraffic.fi/api/v1/metadata/documentation/](http://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html#/data)
+### Swagger API-documentation and sandbox for testing data APIs
+> [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/data)
 
 
 ### Current data of cameras
 
-**Urls**
 > [http://tie.digitraffic.fi/api/v1/data/camera-data/camera-data](http://tie.digitraffic.fi/api/v1/data/camera-data/camera-data)
 >
 > [http://tie.digitraffic.fi/api/v1/data/camera-data/{id}](http://tie.digitraffic.fi/api/v1/data/camera-data/{id})
@@ -79,10 +78,10 @@ The data is updated practically in realtime, but to ensure performance outbound 
 
 # Metadata for Digitraffic services
 
-Camera, TMS (LAM) and weather stations metadata is provided in [GeoJSON Format](http://geojson.org/geojson-spec.html).
+Camera, TMS (LAM) and weather stations metadata is provided in [GeoJSON Format](https://tools.ietf.org/html/rfc7946).
 
-### Swagger API-documentation and sandbox of Digitraffic metadata APIs
-> [http://tie.digitraffic.fi/api/v1/metadata/documentation/](http://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html#/metadata)
+### Swagger API-documentation and sandbox for testing metadata APIs
+> [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html#/metadata)
 
 ### The static information of weather camera presets
 > [http://tie.digitraffic.fi/api/v1/metadata/camera-stations](http://tie.digitraffic.fi/api/v1/metadata/camera-stations)
