@@ -1,38 +1,38 @@
-# Digitraffic-palveluiden metadatat
+# REST/JSON ja WebSocket rajapinnat
 
 Kamera-, LAM- ja tiesääasemien metadata tarjotaan [GeoJSON formaatissa](https://tools.ietf.org/html/rfc7946).
 
-### Swagger API-dokumentaatio and hiekkalaatikko metadata-rajapintojen testaamiseen.
+## Swagger API-dokumentaatio and hiekkalaatikko metadata-rajapintojen testaamiseen.
 
 > [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html#/metadata)
 
-### Kelikameroiden tiedot ja esiasennot
+## Kelikameroiden tiedot ja esiasennot
 
 > [http://tie.digitraffic.fi/api/v1/metadata/camera-stations](http://tie.digitraffic.fi/api/v1/metadata/camera-stations)
 
 Viesti sisältää kelikameroiden staattiset tiedot ja esiasennot
 
-### Keliennusteiden tiejaksot
+## Keliennusteiden tiejaksot
 > [http://tie.digitraffic.fi/api/v1/metadata/forecast-sections](http://tie.digitraffic.fi/api/v1/metadata/forecast-sections)
 
 Viesti sisältää keliennusteiden tiejaksojen staattiset tiedot.
 
-### LAM-pisteiden staattiset tiedot
+## LAM-pisteiden staattiset tiedot
 > [http://tie.digitraffic.fi/api/v1/metadata/tms-stations](http://tie.digitraffic.fi/api/v1/metadata/tms-stations)
 
 Viesti sisältää LAM-asemien staattiset tiedot.
 
-### LAM-asemien anturit
+## LAM-asemien anturit
 > [http://tie.digitraffic.fi/api/v1/metadata/tms-sensors](http://tie.digitraffic.fi/api/v1/metadata/tms-sensors)
 
 Viesti sisältää LAM-asemien antureiden staattiset tiedot.
 
-### Tiesääasemat
+## Tiesääasemat
 > [http://tie.digitraffic.fi/api/v1/metadata/weather-stations](http://tie.digitraffic.fi/api/v1/metadata/weather-stations)
 
 Viesti sisältää tiesääasemien staattiset tiedot.
 
-### Tiesääasemien anturit
+## Tiesääasemien anturit
 > [http://tie.digitraffic.fi/api/v1/metadata/weather-sensors](http://tie.digitraffic.fi/api/v1/metadata/weather-sensors)
 
 Viesti sisältää tiesääasemien antureiden staattiset tiedot.
