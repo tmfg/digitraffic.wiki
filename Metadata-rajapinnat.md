@@ -1,10 +1,10 @@
 # REST/JSON ja WebSocket rajapinnat
 
-Kamera-, LAM- ja tiesääasemien metadata tarjotaan [GeoJSON formaatissa](https://tools.ietf.org/html/rfc7946).
+Kamera-, LAM- ja tiesääasemien metadata tarjotaan [GeoJSON formaatissa](https://tools.ietf.org/html/rfc7946). Koordinaati ovat WGS84 desimaali -muodossa.
 
 ## Swagger API-dokumentaatio and hiekkalaatikko metadata-rajapintojen testaamiseen.
 
-> [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html#/metadata)
+> [http://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/metadata](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/metadata)
 
 ## Kelikameroiden tiedot ja esiasennot
 
