@@ -12,6 +12,8 @@
 
 Viesti sisältää kaikkien julkisten kelikameroiden tiedot ja osoitteen mistä kelikamerakuvat löytyvät. Esim. esiasennon C0150201 kuva löytyy osoitteesta [http://weathercam.digitraffic.fi/C0150201.jpg](http://weathercam.digitraffic.fi/C0150201.jpg).
 
+![Kelikamerakuva C0150201](http://weathercam.digitraffic.fi/C0150201.jpg).
+
 ### Ajantasaiset linkkien sujuvuustiedot sisältäen matka-aikatiedot
 
 > [http://tie.digitraffic.fi/api/v1/data/fluency-current](http://tie.digitraffic.fi/api/v1/data/fluency-current)
