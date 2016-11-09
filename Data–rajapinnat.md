@@ -62,6 +62,8 @@ Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa. Päivitetty viest
 > [http://tie.digitraffic.fi/api/v1/data/tms-data/{id}](http://tie.digitraffic.fi/api/v1/data/tms-data/{id})
 >
 > [ws://tie.digitraffic.fi/api/v1/plain-websockets/tmsdata](ws://tie.digitraffic.fi/api/v1/plain-websockets/tmsdata)
+> 
+> [ws://tie.digitraffic.fi/api/v1/plain-websockets/tmsdata/{lam-station-id}](ws://tie.digitraffic.fi/api/v1/plain-websockets/tmsdata/{lam-station-id})
 
 Viesti sisältää LAM (Liikenteen Automaattinen Mittaus)–asemien mittaustiedot.
 
