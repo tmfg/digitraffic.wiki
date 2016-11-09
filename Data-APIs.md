@@ -64,6 +64,43 @@ The message contains all sensor data available, for each TMS station, including 
 
 The data is updated practically in realtime, but to ensure performance outbound messages are cached for one minute.
 
+Simple WebSocket JavaScript client:
+```html
+<html>
+     <head>
+         <title>Testiclient for lam sensor values</title>
+         <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js" ></script>
+         <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.0.3/sockjs.min.js"></script>
+         <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+         <script>
+             function connect() {
+                 var url = "ws://tie.digitraffic.fi/api/v1/plain-websockets/tmsdata";
+                 var socket = new WebSocket(url);
+                 socket.onopen = function (event) {
+                     console.info('Socket is open');
+                 }
+                 socket.onmessage = function(message) {
+                     addMessage(message);
+                 };
+             }
+             function addMessage(message) {
+                 var text = convert(message);
+                 $(".messages").append(text);
+                 $(".messages").append('\n');
+             }
+             function convert(message) {
+                 return JSON.stringify(JSON.parse(message.data));
+             }
+             connect();
+         </script>
+     </head>
+     <body>
+         <b>All messages:</b>
+         <pre class="messages"></pre>
+     </body>
+ </html>
+```
+
 ### Current data of Weather Stations
 
 > [http://tie.digitraffic.fi/api/v1/data/weather-data](http://tie.digitraffic.fi/api/v1/data/weather-data)
@@ -75,40 +112,3 @@ The message contains the latest measurement data from road weather stations.
 The message contains for each road weather station the sensor values provided by the station.
 
 The data is updated practically in realtime, but to ensure performance outbound messages are cached for one minute.
-
-# Metadata for Digitraffic services
-
-Camera, TMS (LAM) and weather stations metadata is provided in [GeoJSON Format](https://tools.ietf.org/html/rfc7946).
-
-### Swagger API-documentation and sandbox for testing metadata APIs
-> [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html#/metadata)
-
-### The static information of weather camera presets
-> [http://tie.digitraffic.fi/api/v1/metadata/camera-stations](http://tie.digitraffic.fi/api/v1/metadata/camera-stations)
-
-The message contains static information of camera stations and presets.
-
-### The static information of weather forecast sections
-> [http://tie.digitraffic.fi/api/v1/metadata/forecast-sections](http://tie.digitraffic.fi/api/v1/metadata/forecast-sections)
-
-The message contains static information of road weather forecast sections.
-
-### The static information of TMS stations (Traffic Measurement System / LAM)
-> [http://tie.digitraffic.fi/api/v1/metadata/tms-stations](http://tie.digitraffic.fi/api/v1/metadata/tms-stations)
-
-The message contains static information of available TMS stations.
-
-### The static information of available sensors of TMS stations (Traffic Measurement System / LAM)
-> [http://tie.digitraffic.fi/api/v1/metadata/tms-sensors](http://tie.digitraffic.fi/api/v1/metadata/tms-sensors)
-
-The message contains static information of available sensors of TMS stations.
-
-### The static information of weather stations
-> [http://tie.digitraffic.fi/api/v1/metadata/weather-stations](http://tie.digitraffic.fi/api/v1/metadata/weather-stations)
-
-The message contains static information of weather stations.
-
-### The static information of available sensors of weather stations
-> [http://tie.digitraffic.fi/api/v1/metadata/weather-sensors](http://tie.digitraffic.fi/api/v1/metadata/weather-sensors)
-
-The message contains static information of available sensors of weather stations.

@@ -58,12 +58,51 @@ Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa. Päivitetty viest
 > [http://tie.digitraffic.fi/api/v1/data/tms-data](http://tie.digitraffic.fi/api/v1/data/tms-data)
 >
 > [http://tie.digitraffic.fi/api/v1/data/tms-data/{id}](http://tie.digitraffic.fi/api/v1/data/tms-data/{id})
+>
+> [ws://tie.digitraffic.fi/api/v1/plain-websockets/tmsdata](ws://tie.digitraffic.fi/api/v1/plain-websockets/tmsdata)
 
 Viesti sisältää LAM (Liikenteen Automaattinen Mittaus)–asemien mittaustiedot.
 
 Viestissä on kullekin LAM-asemalle liikennemäärä molempiin suuntiin, ja mitattu keskinopeus molempiin suuntiin.
 
 Tietoa päivitetään lähes reaaliaikaisesti, mutta ulospäin tarjottavaa viestiä pidetään välimuistissa minuutin ajan ts. se päivittyy minuutin välein.
+
+Yksinkertainen JavaScript WebSocket asiakassovellus:
+```html
+<html>
+     <head>
+         <title>Testiclient for lam sensor values</title>
+         <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js" ></script>
+         <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.0.3/sockjs.min.js"></script>
+         <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+         <script>
+             function connect() {
+                 var url = "ws://tie.digitraffic.fi/api/v1/plain-websockets/tmsdata";
+                 var socket = new WebSocket(url);
+                 socket.onopen = function (event) {
+                     console.info('Socket is open');
+                 }
+                 socket.onmessage = function(message) {
+                     addMessage(message);
+                 };
+             }
+             function addMessage(message) {
+                 var text = convert(message);
+                 $(".messages").append(text);
+                 $(".messages").append('\n');
+             }
+             function convert(message) {
+                 return JSON.stringify(JSON.parse(message.data));
+             }
+             connect();
+         </script>
+     </head>
+     <body>
+         <b>All messages:</b>
+         <pre class="messages"></pre>
+     </body>
+ </html>
+```
 
 ### Tiesääasemien ajantasaiset mittaustiedot
 
@@ -76,42 +115,3 @@ Viesti sisältää tiesääasemien viimeisimmät mittaustiedot.
 Viestissä on kullekin tiesääasemalle kyseisen aseman anturiarvot.
 
 Tietoa päivitetään lähes reaaliaikaisesti, mutta ulospäin tarjottavaa viestiä pidetään välimuistissa minuutin ajan ts. se päivittyy minuutin välein.
-
-# Digitraffic-palveluiden metadatat
-
-Kamera-, LAM- ja tiesääasemien metadata tarjotaan [GeoJSON formaatissa](https://tools.ietf.org/html/rfc7946).
-
-### Swagger API-dokumentaatio and hiekkalaatikko metadata-rajapintojen testaamiseen.
-
-> [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html#/metadata)
-
-### Kelikameroiden tiedot ja esiasennot
-
-> [http://tie.digitraffic.fi/api/v1/metadata/camera-stations](http://tie.digitraffic.fi/api/v1/metadata/camera-stations)
-
-Viesti sisältää kelikameroiden staattiset tiedot ja esiasennot
-
-### Keliennusteiden tiejaksot
-> [http://tie.digitraffic.fi/api/v1/metadata/forecast-sections](http://tie.digitraffic.fi/api/v1/metadata/forecast-sections)
-
-Viesti sisältää keliennusteiden tiejaksojen staattiset tiedot.
-
-### LAM-pisteiden staattiset tiedot
-> [http://tie.digitraffic.fi/api/v1/metadata/tms-stations](http://tie.digitraffic.fi/api/v1/metadata/tms-stations)
-
-Viesti sisältää LAM-asemien staattiset tiedot.
-
-### LAM-asemien anturit
-> [http://tie.digitraffic.fi/api/v1/metadata/tms-sensors](http://tie.digitraffic.fi/api/v1/metadata/tms-sensors)
-
-Viesti sisältää LAM-asemien antureiden staattiset tiedot.
-
-### Tiesääasemat
-> [http://tie.digitraffic.fi/api/v1/metadata/weather-stations](http://tie.digitraffic.fi/api/v1/metadata/weather-stations)
-
-Viesti sisältää tiesääasemien staattiset tiedot.
-
-### Tiesääasemien anturit
-> [http://tie.digitraffic.fi/api/v1/metadata/weather-sensors](http://tie.digitraffic.fi/api/v1/metadata/weather-sensors)
-
-Viesti sisältää tiesääasemien antureiden staattiset tiedot.
