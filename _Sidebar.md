@@ -34,7 +34,7 @@
 
 *  [Presentation](Presentation)
 
-* **SOAP-apis (SOAP-apis will deprecate in future)**
+* **SOAP-APIs (SOAP-APIs will deprecate in future)**
 
     *  [Metadata](https://github.com/finnishtransportagency/metadata)
     
