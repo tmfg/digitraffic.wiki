@@ -1,10 +1,9 @@
-# Digitrafficin data-rajapinnat
+# REST/JSON ja WebSocket rajapinnat
 
-### Swagger API-dokumentaatio ja hiekkalaatikko data-rajapintojen testaamiseen
+## Swagger API-dokumentaatio ja hiekkalaatikko data-rajapintojen testaamiseen
 > [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/data)
 
-
-### Kelikamerat
+## Kelikamerat
 
 > [http://tie.digitraffic.fi/api/v1/data/camera-data/camera-data](http://tie.digitraffic.fi/api/v1/data/camera-data/camera-data)
 >
@@ -14,7 +13,7 @@ Viesti sisältää kaikkien julkisten kelikameroiden tiedot ja osoitteen mistä 
 
 ![Kelikamerakuva C0150201](http://weathercam.digitraffic.fi/C0150201.jpg).
 
-### Ajantasaiset linkkien sujuvuustiedot sisältäen matka-aikatiedot
+## Ajantasaiset linkkien sujuvuustiedot sisältäen matka-aikatiedot
 
 > [http://tie.digitraffic.fi/api/v1/data/fluency-current](http://tie.digitraffic.fi/api/v1/data/fluency-current)
 >
@@ -24,7 +23,7 @@ Viesti sisältää kullekin linkille viimeisimmän 5 minuutin mediaanimatka-ajan
 
 Viesti päivitetään aina kun uutta mediaanidataa on vastaanotettu MTP:stä, eli noin kerran minuutissa. Jos MTP ei lähetä uutta dataa normaalisti, viestin päivitysväli on vastaavasti pitempi.
 
-### Edellisen päivän sujuvuuden historiatiedot
+## Edellisen päivän sujuvuuden historiatiedot
 
 > [http://tie.digitraffic.fi/api/v1/data/fluency-history-previous-day](http://tie.digitraffic.fi/api/v1/data/fluency-history-previous-day)
 >
@@ -36,12 +35,12 @@ Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa. Päivitetty viest
 
 Viestin suuresta koosta johtuen viestiä ei kannata (tarpeettomasti, kun päivitys on kerran vuorokaudessa) hakea toistuvasti samana päivänä.
 
-### Sujuvuuden historiatiedot halutulta kuulta
+## Sujuvuuden historiatiedot halutulta kuulta
 > [http://tie.digitraffic.fi/api/v1/data/fluency-history/{id}?year={year}&month={month}](http://tie.digitraffic.fi/api/v1/data/fluency-history/{id}?year={year}&month={month})
 
 Viesti sisältää halutun linkin yhden kuukauden kaikki historiatiedot.
 
-### Ajantasaiset vapaat nopeudet
+## Ajantasaiset vapaat nopeudet
 
 > [http://tie.digitraffic.fi/api/v1/data/free-flow-speeds](http://tie.digitraffic.fi/api/v1/data/free-flow-speeds)
 >
@@ -55,7 +54,7 @@ Kun linkki- tai LAM–asema vaihtuu talvinopeusrajoituksesta kesänopeuksiin tai
 
 Viesti päivitetään eräajotyyppisesti kerran vuorokaudessa. Päivitetty viesti on haettavissa 03:30 Suomen aikaa.
 
-### Ajantasaiset LAM mittaustiedot
+## Ajantasaiset LAM mittaustiedot
 
 > [http://tie.digitraffic.fi/api/v1/data/tms-data](http://tie.digitraffic.fi/api/v1/data/tms-data)
 >
@@ -108,7 +107,7 @@ Yksinkertainen JavaScript WebSocket asiakassovellus:
  </html>
 ```
 
-### Tiesääasemien ajantasaiset mittaustiedot
+## Tiesääasemien ajantasaiset mittaustiedot
 
 > [http://tie.digitraffic.fi/api/v1/data/weather-data](http://tie.digitraffic.fi/api/v1/data/weather-data)
 >
