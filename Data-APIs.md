@@ -1,7 +1,7 @@
 # Data APIs for Digitraffic services (REST/JSON ja WebSocket)
 
 ## Swagger API-documentation and sandbox for testing data APIs
-> [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/data)
+> [http://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/data](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/data)
 
 
 ## Current data of cameras
