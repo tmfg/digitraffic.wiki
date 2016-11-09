@@ -12,6 +12,8 @@
 
 The message contains all public camera presets including url where you can find the camera pictures. For example image for camera preset C0150201 can be found at [http://weathercam.digitraffic.fi/C0150201.jpg](http://weathercam.digitraffic.fi/C0150201.jpg).
 
+![Kelikamerakuva C0150201](http://weathercam.digitraffic.fi/C0150201.jpg).
+
 ### Current fluency data of links including journey times
 
 > [http://tie.digitraffic.fi/api/v1/data/fluency-current](http://tie.digitraffic.fi/api/v1/data/fluency-current)
