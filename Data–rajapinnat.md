@@ -1,4 +1,4 @@
-# REST/JSON ja WebSocket rajapinnat
+# Datan rajapinnat (REST/JSON ja WebSocket)
 
 ## Swagger API-dokumentaatio ja hiekkalaatikko data-rajapintojen testaamiseen
 > [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/data)
