@@ -28,7 +28,6 @@
 
 [Home](Digitraffic-in-English)
 
-* **[REST/JSON–APIs](REST–APIs)**
 * **[Metadata-APIs (REST/JSON)](Metadata-APIs)**
 * **[Data-APIs (REST/JSON ja WebSocket)](Data-APIs)**
 
