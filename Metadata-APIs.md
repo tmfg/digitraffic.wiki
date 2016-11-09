@@ -3,7 +3,7 @@
 Camera, TMS (LAM) and weather stations metadata is provided in [GeoJSON Format](https://tools.ietf.org/html/rfc7946).  Coordinates are in WGS84 decimal format.
 
 ## Swagger API-documentation and sandbox for testing metadata APIs
-> [http://tie.digitraffic.fi/api/v1/metadata/documentation/](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html#/metadata)
+> [http://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/metadata](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html#/metadata)
 
 ## The static information of weather camera presets
 > [http://tie.digitraffic.fi/api/v1/metadata/camera-stations](http://tie.digitraffic.fi/api/v1/metadata/camera-stations)
