@@ -1,4 +1,4 @@
-# REST/JSON ja WebSocket rajapinnat
+# Metadatan rajapinnat (REST/JSON)
 
 Kamera-, LAM- ja tiesääasemien metadata tarjotaan [GeoJSON formaatissa](https://tools.ietf.org/html/rfc7946). Koordinaati ovat WGS84 desimaali -muodossa.
 
