@@ -15,7 +15,7 @@ Digitraffic on avoimen datan palvelu. Kaiken palvelusta saatavan tiedon ja palve
 ***
 ### 9.11.2016: Uudet REST/JSON ja WebSocket -rajapinnat käyttöön
 
-> Digitrafficin-palveluun on tuotu uusia rajapintoja REST/JSON-muodossa ja niiden testaamiseen löytyy hiekkalaatikko osoitteesta [https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.htm](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.htm). Myös LAM-datan lukemiseen on tarjolla WebSocket-rajapinta. Lisää tietoa omilla sivuilla:
+> Digitrafficin-palveluun on tuotu uusia rajapintoja REST/JSON-muodossa ja niiden testaamiseen löytyy hiekkalaatikko osoitteesta [https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html). Myös LAM-datan lukemiseen on tarjolla WebSocket-rajapinta. Lisää tietoa omilla sivuilla:
 * [Metadata-rajapinnat (REST/JSON)](Metadata-rajapinnat)
 * [Data-rajapinta (REST/JSON ja WebSocket)](Data–rajapinnat)
 
