@@ -59,6 +59,7 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets
     * **true** = public
 
 *  **presetname1** preset name 1
+    * Value **PUUTTUU** means unknown direction
 
 *  **presetname2** preset name 2
 
