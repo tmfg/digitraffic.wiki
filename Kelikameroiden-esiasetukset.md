@@ -59,7 +59,8 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets
     * **false** = ei julkinen
     * **true** = julkinen
 
-*  **presetname1** Esiasetuksen nimi 1
+*  **presetname1** Esiasetuksen nimi 1 
+    * Arvo **PUUTTUU** tarkoittaa, ettei suuntaa tiedetä
 
 *  **presetname2** Esiasetuksen nimi 2
 
