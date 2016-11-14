@@ -21,8 +21,7 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
 *  **stationid** identifier of a road station
 
 *  **roadstationstatus** state status of a road station
-
-*  **conditioncode** condition code of a road station
+  *  **conditioncode** condition code of a road station
     * **0** = OK
     * **1** = Problems or suspected malfunction
     * **2** = confirmed malfunction
@@ -31,9 +30,9 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
     * **5** = repair work done
     * **6** = repair work interrupted
 
-*  **stationdatacollectionstatus** station data collection and sensor calculation status
-
-*  **statuscode** status code of station data collection and sensor calculation
+*  ~~**stationdatacollectionstatus** station data collection and sensor calculation status~~
+  * **This data is not available anymore**
+  *  **statuscode** status code of station data collection and sensor calculation
     * **-1** = station data is not collected
     * **0** = station data collection and sensor calculation successful
     * **1** = problems in sensor calculation (sensor value not received)
