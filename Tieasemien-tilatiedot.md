@@ -19,7 +19,7 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
 *  **roadstation** yhden tieaseman tilatiedot
 *  **stationid** tieaseman tunniste
 *  **roadstationstatus** tieaseman tila
-*  **conditioncode** tieaseman tilan koodi
+  *  **conditioncode** tieaseman tilan koodi
     * **0** = kunnossa
     * **1** = ongelmia tai vikaepäily
     * **2** = vahvistettu vika
@@ -27,8 +27,9 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
     * **4** = korjauspyyntö lähetetty
     * **5** = korjaushuolt  tehty
     * **6** = korjaus keskeytetty
-*  **stationdatacollectionstatus** aseman keruun ja anturilaskennan onnistumistieto
-*  **statuscode** tieaseman keruun ja anturilaskennan tilan koodi
+*  ~~**stationdatacollectionstatus** aseman keruun ja anturilaskennan onnistumistieto~~
+  * **Tätä tietoa ei ole enää saatavissa**
+  * **statuscode** tieaseman keruun ja anturilaskennan tilan koodi
     * **-1** = asema ei ole keruussa
     * **0** = keruu ja anturilaskenta onnistuivat
     * **1** = anturilaskennassa ongelmia (joku anturi ei saanut arvoa)
@@ -36,4 +37,4 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
     * **3** = asemaan ei saatu yhteyttä
     * **4** = linja varattu
     * **5** = yhteys syntyi, mutta asemalta ei saatu dataa
-*  **updated** tilan päivitysajankohta
+  *  **updated** tilan päivitysajankohta
