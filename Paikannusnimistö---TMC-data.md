@@ -278,7 +278,9 @@ Valta- ja kantateillä liittymät nimetään paikannimen mukaan (esim. Tie 51, E
 Myös seutu- ja yhdysteillä pyritään käyttämään paikannimiä eli tienhaara-liitettä ei käytetä, jos tienhaaran koh-dalla on esimerkiksi kylä tms., jonka mukaan pisteen voi nimetä. Paikannimet eivät välttämättä näy maastossa, mutta kartat ja paikallistuntemus auttavat tunnistamisessa. Jos selkeää paikannimeä ei ole, käytetään tienhaara-liitettä seuraavasti:
 
 • Paikannettavassa solmupisteessä on viitoitus tiellä tai tien päässä sijaitsevaan isompaan paikkaan (esim. Tausta) > Taustan tienhaara.
+
 • Paikannettavassa solmupisteessä on viitoitus kahteen eri suunnassa sijaitsevaan samankokoiseen paikkaan (esim. Svartsåhon ja Haikkoon), käytetään pisteen nimeämisessä tunnetumpaa paikkaa >Svartsån tienhaara.
+
 • Paikannettava solmupiste on yksityistien kohdalla, jonka päässä on esimerkiksi Kvarnvik-niminen paikka > Kvarnvikin yksityistie.
 
 Yhdysteiden solmupisteiden paikannuksessa on usein käytetty nimiä ”tien loppu”, ”kääntöpaikka” ja ”kuormaus-alue”. Erityisesti teiden loput pyritään nimeämään oikealla paikannimellä, kuten tienhaaratkin.
@@ -286,14 +288,16 @@ Kaikkia kuntarajoja ei ole tarpeen ottaa solmupisteiksi ja maakuntarajoja ei yhd
 
 ## Tierekisterin käyttö epäselvissä tapauksissa
 
-Epäselvissä tapauksissa, kun loogista nimeä ei löydy, käytetään pääsääntöisesti tierekisteristä löytyvää nimeä. Tierekisteriin pääsee Liikenneviraston sivujen (liikennevirasto.fi) alalaidassa olevasta linkistä ”Liikenneviraston extranet- ja etäkäyttöpalvelut”. Palvelun käyttäminen vaatii käyttäjätunnuksen, jota pitää erikseen hakea. Palve-lupäällikkö lähettää pyynnön uudesta käyttäjätunnuksesta Reijo Prokkolalle, joka puolestaan toimittaa pyynnön eteenpäin. Kirjautumisen jälkeen valitaan Väylätieto > Tie > Tierekisteri > Käynnistys > Tierekisterin katselu (Uu-si) > Solmut ja liittymät.
+Epäselvissä tapauksissa, kun loogista nimeä ei löydy, käytetään pääsääntöisesti tierekisteristä löytyvää nimeä. Tierekisteriin pääsee Liikenneviraston sivujen (liikennevirasto.fi) alalaidassa olevasta linkistä ”Liikenneviraston extranet- ja etäkäyttöpalvelut”. Palvelun käyttäminen vaatii käyttäjätunnuksen, jota pitää erikseen hakea. Kirjautumisen jälkeen valitaan Väylätieto > Tie > Tierekisteri > Käynnistys > Tierekisterin katselu (Uusi) > Solmut ja liittymät.
 
 ## Nimistön käännös ruotsin kielelle
 
 Paikannusnimistön kohteille lisätään mahdollisimman kattavasti myös ruotsinkielinen nimi.
 
 Paikannimiin ja tiennimiin pohjautuvat nimet käännetään kaikissa kaksikielisissä kunnissa. Ruotsinkielinen kään-nös perustuu:
+
 • paikannimien osalta Maanmittauslaitoksen paikannimitietokantaan
+
 • tiennimien osalta Digiroadin ruotsinkielisiin tiennimiin
 
 Yleiskieliset nimet (”kunnanraja”, ”maakuntaraja”, ”yksityistie”, “kiertoliittymä” jne.) käännetään koko maassa
