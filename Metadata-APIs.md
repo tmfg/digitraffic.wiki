@@ -1,5 +1,7 @@
 # Metadata APIs (REST/JSON)
 
+Metadatas are updated twice a day and stations status information on every hour.
+
 Camera, TMS (LAM) and weather stations metadata is provided in [GeoJSON Format](https://tools.ietf.org/html/rfc7946).  Coordinates are in WGS84 decimal format.
 
 ## Swagger API-documentation and sandbox for testing metadata APIs
@@ -10,7 +12,7 @@ Camera, TMS (LAM) and weather stations metadata is provided in [GeoJSON Format](
 
 The message contains static information of camera stations and presets.
 
-## The static information of weather forecast sections
+## The static information of weather forecast sections (Not available at the moment)
 > [http://tie.digitraffic.fi/api/v1/metadata/forecast-sections](http://tie.digitraffic.fi/api/v1/metadata/forecast-sections)
 
 The message contains static information of road weather forecast sections.
