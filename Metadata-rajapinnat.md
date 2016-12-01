@@ -1,6 +1,6 @@
 # Metadatan rajapinnat (REST/JSON)
 
-Metadatat päivitetään yleisesti kaksi kertaa vuorokaudessa, mutta asemien statustiedot päivitetään tunnin välein.
+Metadatat päivitetään yleisesti kaksi kertaa vuorokaudessa ja asemien statustiedot tunnin välein.
 
 Kamera-, LAM- ja tiesääasemien metadata tarjotaan [GeoJSON formaatissa](https://tools.ietf.org/html/rfc7946). Koordinaati ovat WGS84 desimaali -muodossa.
 
