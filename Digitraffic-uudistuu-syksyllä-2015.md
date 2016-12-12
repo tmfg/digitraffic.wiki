@@ -13,7 +13,8 @@ Uuden rajapinnan keskeisimmät erot vanhoihin Pro- ja Open DIgitraffic -palvelui
 ### Kelikamerakuvat
 
 Kelikameroiden jakelupalvelimen osoite tulee muuttumaan. Uusi jakeluosoite ei ole vielä varmistunut, mutta se tulee näkymään normaalisti kelikameroiden esiasetus-viestien baseUrl-parametrissä.
-Häiriötiedoterajapinta
+
+### Häiriötiedoterajapinta
 
 Häiriötiedoterajapinnan toiminnallisuus tulee muuttumaan. Häiriötiedoterajapintaan tehty kutsu ilman maxAge-elementtiä palauttaa 100 vimeisen minuutin aikana julkaistut häiriötiedotekutsut. Häiriötiedoterajapinnan kutsu maxAge-elementin kanssa toimii kuten ennenkin.
 
