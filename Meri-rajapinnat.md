@@ -14,7 +14,8 @@ Kaikkien laivojen seuraaminen
 Yhden laivan seuraaminen mmsi:n perusteella
 > ws://localhost:9001/api/v1/plain-websockets/locations/{mmsi}
 
-
+Yksinkertainen JavaScript WebSocket -clientti
+```
 <html>
 <head>
     <title>Testiclient for vessel locations</title>
@@ -62,8 +63,8 @@ Yhden laivan seuraaminen mmsi:n perusteella
     </script>
 </head>
 <body>
-
     Vessel locations:
     <div class="locations" />
 </body>
 </html>
+```
