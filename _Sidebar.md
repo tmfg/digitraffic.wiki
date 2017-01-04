@@ -1,7 +1,8 @@
-[Etusivu](Home)
+## [Etusivu](Home)
 
-*  [Palvelukuvaus](Palvelukuvaus)
+* [Palvelukuvaus](Palvelukuvaus)
 
+## Tie
 * **[Metadata-rajapinnat (REST/JSON)](Metadata-rajapinnat)**
 * **[Data-rajapinta (REST/JSON ja WebSocket)](Data–rajapinnat)**
 
@@ -24,9 +25,11 @@
 *  [Yhteystiedot](yhteystiedot)
 
 
-**In English**
+## In English
 
-[Home](Digitraffic-in-English)
+## [Home](Digitraffic-in-English)
+
+## Tie
 
 * **[Metadata-APIs (REST/JSON)](Metadata-APIs)**
 * **[Data-APIs (REST/JSON ja WebSocket)](Data-APIs)**
