@@ -6,6 +6,11 @@
 * **[Metadata-rajapinnat (REST/JSON)](Metadata-rajapinnat)**
 * **[Data-rajapinta (REST/JSON ja WebSocket)](Data–rajapinnat)**
 
+## Meri
+
+* [Meri-rajapinnat](Meri-rajapinnat) (REST/JSON ja WebSocket)
+
+## Tie - vanhat
 * **SOAP-rajapinnat (Tulevat poistumaan tulevaisuudessa)**
 
     *  [Metadata](https://github.com/finnishtransportagency/metadata)
@@ -29,12 +34,18 @@
 
 ## [Home](Digitraffic-in-English)
 
-## Tie
+## Road
 
 * **[Metadata-APIs (REST/JSON)](Metadata-APIs)**
 * **[Data-APIs (REST/JSON ja WebSocket)](Data-APIs)**
 
 *  [Presentation](Presentation)
+
+## Maritime
+
+* [Maritime-APIs](Maritime-APIs) (REST/JSON ja WebSocket)
+
+## Road – old
 
 * **SOAP-APIs (SOAP-APIs will deprecate in future)**
 
