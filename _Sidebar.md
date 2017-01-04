@@ -1,17 +1,18 @@
 ## [Etusivu](Home)
 
 * [Palvelukuvaus](Palvelukuvaus)
+*  [Yhteystiedot](yhteystiedot)
 
 ## Tie
-* **[Metadata-rajapinnat (REST/JSON)](Metadata-rajapinnat)**
-* **[Data-rajapinta (REST/JSON ja WebSocket)](Data–rajapinnat)**
+* [Metadata-rajapinnat (REST/JSON)](Metadata-rajapinnat)
+* [Data-rajapinta (REST/JSON ja WebSocket)](Data–rajapinnat)
 
 ## Meri
 
-* [Meri-rajapinnat](Meri-rajapinnat) (REST/JSON ja WebSocket)
+* [Meri-rajapinnat (REST/JSON ja WebSocket)](Meri-rajapinnat) 
 
 ## Tie - vanhat
-* **SOAP-rajapinnat (Tulevat poistumaan tulevaisuudessa)**
+* **SOAP-rajapinnat (Tulevat poistumaan tulevaisuudessa)** :bangbang:
 
     *  [Metadata](https://github.com/finnishtransportagency/metadata)
 
@@ -27,27 +28,25 @@
         * [Tiejaksojen keliennusteet](Tiejaksojen keliennusteet)
         * [Liikenteen häiriötiedot](Liikenteen häiriötiedotteet)
 
-*  [Yhteystiedot](yhteystiedot)
-
-
 ## In English
 
 ## [Home](Digitraffic-in-English)
+
+*  [Presentation](Presentation)
+*  [Contact information](Contact-information)
 
 ## Road
 
 * **[Metadata-APIs (REST/JSON)](Metadata-APIs)**
 * **[Data-APIs (REST/JSON ja WebSocket)](Data-APIs)**
 
-*  [Presentation](Presentation)
-
 ## Maritime
 
-* [Maritime-APIs](Maritime-APIs) (REST/JSON ja WebSocket)
+* [Maritime APIs (REST/JSON and WebSocket)](Maritime-APIs) 
 
 ## Road – old
 
-* **SOAP-APIs (SOAP-APIs will deprecate in future)**
+* **SOAP-APIs (SOAP-APIs will deprecate in future)** :bangbang:
 
     *  [Metadata](https://github.com/finnishtransportagency/metadata)
     
@@ -62,9 +61,5 @@
         * [Camera presets](Camera presets)
         * [Road weather forecasts](Road weather forecasts)
         * [Traffic disorders](Traffic disorders)
-
-
-*  [Contact information](yhteystiedot_en)
-
 
 ![Creative Commons -lisenssi](https://i.creativecommons.org/l/by/4.0/88x31.png)
