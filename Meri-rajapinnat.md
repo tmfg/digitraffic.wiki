@@ -1,6 +1,8 @@
+:bangbang: BETA
+
 # REST/JSON-rajapinnat
 
-Rajapintakuvaukset löytyvät [Swagger-dokumentaatiosta](https://meri.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
+Rajapintakuvaukset löytyvät [Swagger-dokumentaatiosta](https://meri-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
 
 Sekä metadataa että dataa päivitetään reaaliaikaisesti.
 
@@ -12,7 +14,7 @@ Kaikkien laivojen seuraaminen
 > ws://meri-test.digitraffic.fi/api/v1/plain-websockets/locations
 
 Yhden laivan seuraaminen mmsi:n perusteella
-> ws://localhost:9001/api/v1/plain-websockets/locations/{mmsi}
+> ws://meri-test.digitraffic.fi/api/v1/plain-websockets/locations/{mmsi}
 
 Yksinkertainen JavaScript WebSocket -clientti
 ```
