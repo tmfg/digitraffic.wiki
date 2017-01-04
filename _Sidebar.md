@@ -9,7 +9,7 @@
 
 ## Meri
 
-* [Meri-rajapinnat (REST/JSON ja WebSocket)](Meri-rajapinnat) 
+* [Meri-rajapinnat (REST/JSON ja WebSocket) (BETA)](Meri-rajapinnat-(BETA)) 
 
 ## Tie - vanhat
 * **SOAP-rajapinnat (Tulevat poistumaan tulevaisuudessa)** :bangbang:
@@ -42,7 +42,7 @@
 
 ## Maritime
 
-* [Maritime APIs (REST/JSON and WebSocket)](Maritime-APIs) 
+* [Maritime APIs (REST/JSON and WebSocket) (BETA)](Maritime-APIs-(BETA)) 
 
 ## Road – old
 
