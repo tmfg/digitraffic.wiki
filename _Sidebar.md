@@ -1,7 +1,7 @@
 ## [Etusivu](Home)
 
 * [Palvelukuvaus](Palvelukuvaus)
-*  [Yhteystiedot](yhteystiedot)
+*  [Yhteystiedot](Yhteystiedot)
 
 ## Tie
 * [Metadata-rajapinnat (REST/JSON)](Metadata-rajapinnat)
