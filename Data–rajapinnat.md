@@ -77,7 +77,7 @@ Yksinkertainen JavaScript WebSocket asiakassovellus:
          <title>Testiclient for lam sensor values</title>
          <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js" ></script>
          <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.0.3/sockjs.min.js"></script>
-         <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+
          <script>
              function connect() {
                  var url = "ws://tie.digitraffic.fi/api/v1/plain-websockets/tmsdata";
