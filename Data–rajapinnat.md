@@ -5,7 +5,7 @@
 
 ## Kelikamerat
 
-> [http://tie.digitraffic.fi/api/v1/data/camera-data/camera-data](http://tie.digitraffic.fi/api/v1/data/camera-data/camera-data)
+> [http://tie.digitraffic.fi/api/v1/data/camera-data](http://tie.digitraffic.fi/api/v1/data/camera-data)
 >
 > [http://tie.digitraffic.fi/api/v1/data/camera-data/{id}](http://tie.digitraffic.fi/api/v1/data/camera-data/{id})
 
