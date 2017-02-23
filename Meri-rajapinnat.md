@@ -1,8 +1,6 @@
-:bangbang: BETA
-
 # REST/JSON-rajapinnat
 
-Rajapintakuvaukset löytyvät [Swagger-dokumentaatiosta](https://meri-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
+Rajapintakuvaukset löytyvät [Swagger-dokumentaatiosta](https://meri.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
 
 Sekä metadataa että dataa päivitetään reaaliaikaisesti.
 
@@ -11,10 +9,10 @@ Sekä metadataa että dataa päivitetään reaaliaikaisesti.
 Laivojen sijainteja voi kuunnella WebSocket-rajapinnoista:
 
 Kaikkien laivojen seuraaminen
-> ws://meri-test.digitraffic.fi/api/v1/plain-websockets/locations
+> ws://meri.digitraffic.fi/api/v1/plain-websockets/locations
 
 Yhden laivan seuraaminen mmsi:n perusteella
-> ws://meri-test.digitraffic.fi/api/v1/plain-websockets/locations/{mmsi}
+> ws://meri.digitraffic.fi/api/v1/plain-websockets/locations/{mmsi}
 
 Yksinkertainen JavaScript WebSocket -clientti
 ```
@@ -29,7 +27,7 @@ Yksinkertainen JavaScript WebSocket -clientti
 
         function connect() {
             console.log('trying to connect...');
-            var socket = new WebSocket('ws://meri-test.digitraffic.fi/api/v1/plain-websockets/locations');
+            var socket = new WebSocket('ws://meri.digitraffic.fi/api/v1/plain-websockets/locations');
             console.info('Socket is ' + socket.readyState);
             socket.onopen = function (event) {
                 console.info('Socket is open');
