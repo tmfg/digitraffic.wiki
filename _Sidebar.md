@@ -9,7 +9,7 @@
 
 ## Meri
 
-* [Meri-rajapinnat (REST/JSON ja WebSocket) (BETA)](Meri-rajapinnat-(BETA)) 
+* [Meri-rajapinnat (REST/JSON ja WebSocket)](Meri-rajapinnat) 
 
 ## Tie - vanhat
 * **SOAP-rajapinnat (Tulevat poistumaan tulevaisuudessa)** :bangbang:
