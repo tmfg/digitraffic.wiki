@@ -23,11 +23,12 @@ Yksinkertainen JavaScript WebSocket -clientti
     <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.0.3/sockjs.min.js"></script>
 
     <script>
+
         var lines = [];
 
         function connect() {
             console.log('trying to connect...');
-            var socket = new WebSocket('ws://meri.digitraffic.fi/api/v1/plain-websockets/locations');
+            var socket = new WebSocket('ws://meri-test.digitraffic.fi/api/v1/plain-websockets/locations');
             console.info('Socket is ' + socket.readyState);
             socket.onopen = function (event) {
                 console.info('Socket is open');
@@ -41,7 +42,7 @@ Yksinkertainen JavaScript WebSocket -clientti
         function addMessage(message) {
             var text = convert(message);
 
-            if (lines.length > 100) {
+            if (lines.length > 50) {
                 lines.shift();
             }
 
@@ -53,9 +54,7 @@ Yksinkertainen JavaScript WebSocket -clientti
         }
 
         function convert(message) {
-            if (typeof message.attributes !== 'undefined' && typeof message.attributes.mmsi !== 'undefined') {
-                return 'mmsi: ' + message.attributes.mmsi + ':\t ' + JSON.stringify(message);
-            }
+            return JSON.stringify(message);
         }
 
         connect();
