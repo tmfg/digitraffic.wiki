@@ -16,7 +16,14 @@ Listening all vessels
 Listening one vessel with mmsi
 > ws://localhost:9001/api/v1/plain-websockets/locations/{mmsi}
 
-Message examples::
+## Message formats:
+```
+{
+    "type" : < "VESSEL_LOCATION" | "VESSEL_METADATA" | "STATUS" >,
+    "data" : < location geojson data | metadata | status >
+}
+```
+Message examples:
 
 Metadata message
 ```
@@ -26,6 +33,11 @@ Metadata message
 Vessel location message
 ```
 {"type":"VESSEL_LOCATION","data":{"mmsi":563907000,"type":"Feature","geometry":{"type":"Point","coordinates":[24.951581666666666,59.49639333333334]},"properties":{"sog":0.1,"cog":169.3,"navStat":5,"rot":0,"posAcc":true,"raim":false,"heading":311,"timestamp":34,"timestampExternal":1487938959356}}}
+```
+
+Status message
+```
+{"type":"STATUS","data":{"status":"CONNECTED"}}
 ```
 
 Simple JavaScript WebSocket client
