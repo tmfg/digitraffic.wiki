@@ -16,6 +16,18 @@ Listening all vessels
 Listening one vessel with mmsi
 > ws://localhost:9001/api/v1/plain-websockets/locations/{mmsi}
 
+Message examples::
+
+Metadata message
+```
+{"type":"VESSEL_METADATA","data":{"mmsi":255805753,"name":"CHRISTIAN ESSBERGER","shipType":80,"referencePointA":79,"referencePointB":22,"referencePointC":8,"referencePointD":8,"posType":1,"draught":61,"imo":9212498,"callSign":"CQCC","eta":176640,"timestamp":1487938960141,"destination":"PORVOO"}}
+```
+
+Vessel location message
+```
+{"type":"VESSEL_LOCATION","data":{"mmsi":563907000,"type":"Feature","geometry":{"type":"Point","coordinates":[24.951581666666666,59.49639333333334]},"properties":{"sog":0.1,"cog":169.3,"navStat":5,"rot":0,"posAcc":true,"raim":false,"heading":311,"timestamp":34,"timestampExternal":1487938959356}}}
+```
+
 Simple JavaScript WebSocket client
 ```
 <html>
@@ -23,9 +35,9 @@ Simple JavaScript WebSocket client
     <title>Testiclient for vessel locations</title>
     <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js" ></script>
     <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.0.3/sockjs.min.js"></script>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
 
     <script>
+
         var lines = [];
 
         function connect() {
@@ -44,7 +56,7 @@ Simple JavaScript WebSocket client
         function addMessage(message) {
             var text = convert(message);
 
-            if (lines.length > 100) {
+            if (lines.length > 50) {
                 lines.shift();
             }
 
@@ -56,9 +68,7 @@ Simple JavaScript WebSocket client
         }
 
         function convert(message) {
-            if (typeof message.attributes !== 'undefined' && typeof message.attributes.mmsi !== 'undefined') {
-                return 'mmsi: ' + message.attributes.mmsi + ':\t ' + JSON.stringify(message);
-            }
+            return JSON.stringify(message);
         }
 
         connect();
