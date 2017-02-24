@@ -42,7 +42,7 @@
 
 ## Maritime
 
-* [Maritime APIs (REST/JSON and WebSocket) (BETA)](Maritime-APIs-(BETA)) 
+* [Maritime APIs (REST/JSON and WebSocket)](Maritime-APIs) 
 
 ## Road – old
 
