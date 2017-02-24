@@ -1,5 +1,3 @@
-:bangbang: *BETA*
-
 # REST/JSON-APIs
 
 Test API documentations are found at [Swagger-documentation](https://meri.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
