@@ -14,7 +14,7 @@ Listening all vessels
 > ws://meri-test.digitraffic.fi/api/v1/plain-websockets/locations
 
 Listening one vessel with mmsi
-> ws://localhost:9001/api/v1/plain-websockets/locations/{mmsi}
+> ws://meri-test.digitraffic.fi/api/v1/plain-websockets/locations/{mmsi}
 
 ## Message formats:
 ```
