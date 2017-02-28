@@ -1,3 +1,5 @@
+> Only links of Helsinki Metropolitan Area are measured. Link numbers are 1 to 3 digits long and under 1000 for Helsinki Metropolitan Area.
+
 The message contains a median travel time (seconds) calculated from a 5 minute period. 
 For each link there is a median number, and a timestamp of the latest update of the 
 median. 
