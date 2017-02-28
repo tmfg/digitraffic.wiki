@@ -1,3 +1,4 @@
+> Only links of Helsinki Metropolitan Area are measured. Link numbers are one to three digits long and under 1000 for Helsinki Metropolitan Area.
 
 The message contains for each link the latest 5 minute median, corresponding average 
 speed, fluency class, and timestamp of the latest update.
@@ -39,4 +40,3 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/trafficFluency
 
 *  **nobs** number of observations that were used to calculate the median journey time. 
     * **-1** = unknown
-
