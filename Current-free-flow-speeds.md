@@ -1,3 +1,5 @@
+> Only links of Helsinki Metropolitan Area are measured. Link numbers are 1 to 3 digits long and under 1000 for Helsinki Metropolitan Area.
+
 The message contains the current free flow speed values for links and LAM stations.
 
 When a link or a LAM station changes from winter speed limits to summer speed limits, or vice versa, the contents of this message change.
