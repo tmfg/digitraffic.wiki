@@ -18,15 +18,15 @@
 
     *  [Rajapinnat](rajapinnat)
         * [Ajantasaiset sujuvuustiedot](Ajantasaiset%20sujuvuustiedot)
-        * [Ajantasaiset matka-aikatiedot](Ajantasaiset matka aikatiedot)
-        * [Edellisen päivän sujuvuuden historiatiedot](Edellisen päivän sujuvuuden historiatiedot)
-        * [Ajantasaiset LAM-mittaustiedot](Ajantasaiset LAM mittaustiedot)
-        * [Ajantasaiset vapaat nopeudet](Ajantasaiset vapaat nopeudet)
-        * [Tiesääasemien ajantasaiset mittaustiedot](Tiesääasemien ajantasaiset mittaustiedot)
-        * [Tieasemien tilatiedot](Tieasemien tilatiedot)
-        * [Kelikameroiden esiasetukset](Kelikameroiden esiasetukset)
-        * [Tiejaksojen keliennusteet](Tiejaksojen keliennusteet)
-        * [Liikenteen häiriötiedot](Liikenteen häiriötiedotteet)
+        * [Ajantasaiset matka-aikatiedot](Ajantasaiset%20matka%20aikatiedot)
+        * [Edellisen päivän sujuvuuden historiatiedot](Edellisen%20päivän%20sujuvuuden%20historiatiedot)
+        * [Ajantasaiset LAM-mittaustiedot](Ajantasaiset%20LAM%20mittaustiedot)
+        * [Ajantasaiset vapaat nopeudet](Ajantasaiset%20vapaat%20nopeudet)
+        * [Tiesääasemien ajantasaiset mittaustiedot](Tiesääasemien%20ajantasaiset%20mittaustiedot)
+        * [Tieasemien tilatiedot](Tieasemien%20tilatiedot)
+        * [Kelikameroiden esiasetukset](Kelikameroiden%20esiasetukset)
+        * [Tiejaksojen keliennusteet](Tiejaksojen%20keliennusteet)
+        * [Liikenteen häiriötiedot](Liikenteen-häiriötiedotteet)
 
 ## In English
 
