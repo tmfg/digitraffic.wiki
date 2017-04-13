@@ -38,3 +38,21 @@ Viesti sisältää tiesääasemien staattiset tiedot.
 > [http://tie.digitraffic.fi/api/v1/metadata/weather-sensors](http://tie.digitraffic.fi/api/v1/metadata/weather-sensors)
 
 Viesti sisältää tiesääasemien antureiden staattiset tiedot.
+
+# Tiejaksojen hakeminen
+
+Tiejaksojen tiedot löytyvät Liikenneviraston WFS-rajapinnasta.
+
+## WFS-rajapinta
+> https://julkinen.liikennevirasto.fi/inspirepalvelu/wfs?request=getcapabilities
+
+## Tieosoiteverkko JSON-muodossa WFS-rajapinnasta
+> https://julkinen.liikennevirasto.fi/inspirepalvelu/wfs?request=getfeature&&VERSION=2.0.0&OUTPUTFORMAT=json&TYPENAMES=avoin:tieosoiteverkko&SRSNAME=EPSG:3067
+
+## Datan kuvailu
+> https://extranet.liikennevirasto.fi/inspirepalvelu/avoin/wfs?SERVICE=WFS&REQUEST=DescribeFeaturetype&VERSION=2.0.0&TYPENAME=avoin:tieosoiteverkko
+
+## Geoserverin dokumentaatiossa on WFS:n käyttöön yleistä ohjeistusta
+> http://docs.geoserver.org/latest/en/user/services/wfs/reference.html
+## Datasettien tarkempia kuvauksia
+> http://www.liikennevirasto.fi/avoindata/tietoaineistot
