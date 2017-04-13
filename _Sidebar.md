@@ -17,7 +17,7 @@
     *  [Metadata](https://github.com/finnishtransportagency/metadata)
 
     *  [Rajapinnat](rajapinnat)
-        * [Ajantasaiset sujuvuustiedot](Ajantasaiset sujuvuustiedot)
+        * [Ajantasaiset sujuvuustiedot](Ajantasaiset%20sujuvuustiedot)
         * [Ajantasaiset matka-aikatiedot](Ajantasaiset matka aikatiedot)
         * [Edellisen päivän sujuvuuden historiatiedot](Edellisen päivän sujuvuuden historiatiedot)
         * [Ajantasaiset LAM-mittaustiedot](Ajantasaiset LAM mittaustiedot)
