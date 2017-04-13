@@ -39,6 +39,8 @@ Viesti sisältää tiesääasemien staattiset tiedot.
 
 Viesti sisältää tiesääasemien antureiden staattiset tiedot.
 
+***
+
 # Tiejaksojen hakeminen
 
 Tiejaksojen tiedot löytyvät Liikenneviraston WFS-rajapinnasta.
