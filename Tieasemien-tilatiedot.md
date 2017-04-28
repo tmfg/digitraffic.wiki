@@ -1,3 +1,5 @@
+**HUOM :bangbang: Toiminnassa 31.8.2017 asti! Siirry käyttämään uusia REST/JSON-rajapintoja.**
+
 Viesti sisältää kaikien asematyyppien keruun ja anturilaskennan onnistumistiedon. Aseman 
 tila annetaan LAM-asemia lukuunottamatta kaikille asematyypeille.
 
