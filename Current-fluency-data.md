@@ -1,3 +1,5 @@
+** NOTE: bangbang: End of life on August 31, 2017! Start using new REST/JSON-APIS before that.**
+
 > Only links of Helsinki Metropolitan Area are measured. Link numbers are one to three digits long and under 1000 for Helsinki Metropolitan Area.
 
 The message contains for each link the latest 5 minute median, corresponding average 
