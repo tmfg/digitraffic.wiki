@@ -1,3 +1,5 @@
+** NOTE: bangbang: End of life on August 31, 2017! Start using new REST/JSON-APIS before that.**
+
 The message contains the latest measurement data from road weather stations.
 
 The message contains, for each road weather station, the sensor values provided by the station.
