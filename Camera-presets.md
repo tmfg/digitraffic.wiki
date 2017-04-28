@@ -1,3 +1,5 @@
+** NOTE: bangbang: End of life on August 31, 2017! Start using new REST/JSON-APIS before that.**
+
 The message contains all public camera presets and the baseurl where you can find the camera pictures. Camera picture URL is constructed from baseurl, presetid and .jpg file extension 
 
 **For example**
@@ -66,4 +68,3 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets
 *  **nearestroadstationid** id of the nearest road station 
 
 *  **piclastmodified** last modified date of camera picture, both in UTC time zone and local (Finnish) time zone
-
