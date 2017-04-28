@@ -1,3 +1,5 @@
+** NOTE: bangbang: End of life on August 31, 2017! Start using new REST/JSON-APIS before that.**
+
 The message contains the latest measurement data from LAM stations.
 
 The message contains, for each LAM station, traffic volume in both directions and average speed in both directions.
