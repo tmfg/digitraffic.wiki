@@ -1,4 +1,4 @@
-** NOTE: bangbang: End of life on August 31, 2017! Start using new REST/JSON-APIS before that.**
+**NOTE :bangbang: End of life on August 31, 2017! Start using new REST/JSON-APIS before that.**
 
 The message contains weather forecasts for road parts. The element roadconditionsdata is specified in the schema provided by Foreca:
 
