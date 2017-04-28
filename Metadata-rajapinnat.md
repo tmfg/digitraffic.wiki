@@ -43,7 +43,7 @@ Viesti sisältää tiesääasemien antureiden staattiset tiedot.
 
 # Tiejaksojen hakeminen
 
-Tiejaksojen tiedot löytyvät Liikenneviraston WFS-rajapinnasta.
+Tiejaksojen tiedot löytyvät Liikenneviraston [Lataus- ja katselupalvelun](http://www.liikennevirasto.fi/avoindata/katselu-lataus) WFS-rajapinnasta.
 
 ## WFS-rajapinta
 > https://julkinen.liikennevirasto.fi/inspirepalvelu/wfs?request=getcapabilities
