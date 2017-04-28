@@ -1,3 +1,5 @@
+**HUOM :bangbang: Toiminnassa 31.8.2017 asti! Siirry käyttämään uusia REST/JSON-rajapintoja.**
+
 Viesti sisältää LAM (Liikenteen Automaattinen Mittaus)–asemien mittaustiedot.
 
 Viestissä on kullekin LAM-asemalle liikennemäärä molempiin suuntiin, ja mitattu 
