@@ -1,3 +1,5 @@
+** NOTE: bangbang: End of life on August 31, 2017! Start using new REST/JSON-APIS before that.**
+
 > Only links of Helsinki Metropolitan Area are measured. Link numbers are 1 to 3 digits long and under 1000 for Helsinki Metropolitan Area.
 
 The message contains the current free flow speed values for links and LAM stations.
