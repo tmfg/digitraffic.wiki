@@ -1,3 +1,5 @@
+**HUOM :bangbang: Toiminnassa 31.8.2017 asti! Siirry käyttämään uusia REST/JSON-rajapintoja.**
+
 Viesti sisältää tiesääasemien viimeisimmät mittaustiedot.
 
 Viestissä on kullekin tiesääasemalle kyseisen aseman anturiarvot.
