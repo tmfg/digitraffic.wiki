@@ -1,3 +1,5 @@
+** NOTE: bangbang: End of life on August 31, 2017! Start using new REST/JSON-APIS before that.**
+
 The message contains the latest datex2 traffic disorders.
 
 There are two web service operations to get the message.
