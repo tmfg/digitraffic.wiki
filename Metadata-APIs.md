@@ -36,3 +36,23 @@ The message contains static information of weather stations.
 > [http://tie.digitraffic.fi/api/v1/metadata/weather-sensors](http://tie.digitraffic.fi/api/v1/metadata/weather-sensors)
 
 The message contains static information of available sensors of weather stations.
+
+***
+
+# Road sections
+
+Road sections can be found in Finnish Transport Agencys [View and download services](http://www.liikennevirasto.fi/avoindata/katselu-lataus) WFS-API.
+
+## Web feature services WFS-API
+> https://julkinen.liikennevirasto.fi/inspirepalvelu/wfs?request=getcapabilities
+
+## Road network in JSON-format from WFS-API
+> https://julkinen.liikennevirasto.fi/inspirepalvelu/wfs?request=getfeature&&VERSION=2.0.0&OUTPUTFORMAT=json&TYPENAMES=avoin:tieosoiteverkko&SRSNAME=EPSG:3067
+
+## Data desctriptions
+> https://extranet.liikennevirasto.fi/inspirepalvelu/avoin/wfs?SERVICE=WFS&REQUEST=DescribeFeaturetype&VERSION=2.0.0&TYPENAME=avoin:tieosoiteverkko
+
+## General documentation of Geoserver
+> http://docs.geoserver.org/latest/en/user/services/wfs/reference.html
+## More detailed description of Materials
+> http://www.liikennevirasto.fi/web/en/open-data/materials
