@@ -12,7 +12,7 @@
 * [Meri-rajapinnat (REST/JSON ja WebSocket)](Meri-rajapinnat) 
 
 ## Tie - vanhat
-* **SOAP-rajapinnat (Tulevat poistumaan 1.9.2017)** :bangbang:
+* **SOAP-rajapinnat (Tulevat poistumaan 31.8.2017 jälkeen)** :bangbang:
 
     *  [Metadata](https://github.com/finnishtransportagency/metadata)
 
@@ -46,7 +46,7 @@
 
 ## Road – old
 
-* **SOAP-APIs (SOAP-APIs will deprecate on 1.9.2017)** :bangbang:
+* **SOAP-APIs (SOAP-APIs will be at the end of life after 31.8.2017)** :bangbang:
 
     *  [Metadata](https://github.com/finnishtransportagency/metadata)
     
