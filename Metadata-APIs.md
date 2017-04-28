@@ -41,7 +41,7 @@ The message contains static information of available sensors of weather stations
 
 # Road sections
 
-Road sections can be found in Finnish Transport Agencys [View and download services](http://www.liikennevirasto.fi/avoindata/katselu-lataus) WFS-API.
+Road sections can be found in Finnish Transport Agencys [View and download services](http://www.liikennevirasto.fi/avoindata/katselu-lataus) via WFS-API.
 
 ## Web feature services WFS-API
 > https://julkinen.liikennevirasto.fi/inspirepalvelu/wfs?request=getcapabilities
