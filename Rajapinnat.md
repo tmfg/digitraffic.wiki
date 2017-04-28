@@ -1,4 +1,5 @@
 
+**HUOM :bangbang: Toiminnassa 31.8.2017 asti! Siirry käyttämään uusia REST/JSON-rajapintoja.**
 
 | Rajapinta                                                                    | url   |     | 
 | ---------                                                                    | ----   | ---    | 
@@ -13,7 +14,6 @@
 | Kelikameroiden esiasetukset                                                  | http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets |  | 
 | Tiejaksojen keliennusteet                                                    | http://tie.digitraffic.fi/sujuvuus/ws/roadConditions |  | 
 | Häiriötiedotteet                                                           | http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders |  | 
-
 
 
 
