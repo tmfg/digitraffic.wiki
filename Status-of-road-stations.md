@@ -1,3 +1,5 @@
+** NOTE: bangbang: End of life on August 31, 2017! Start using new REST/JSON-APIS before that.**
+
 The message contains station data collection and sensor calculation status information for all road station types. In addition, the message contains road station state status for all station types except the LAM type.
 
 The message is updated when new data arrives from FTA's servers. Typically this occurs once per five minutes.
@@ -42,4 +44,3 @@ IF: http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses
     * **5** = connection successful, but not data available
 
 *  **updated** timestamp of the latest update of this station state
-
