@@ -1,3 +1,5 @@
+**HUOM :bangbang: Toiminnassa 31.8.2017 asti! Siirry käyttämään uusia REST/JSON-rajapintoja.**
+
 Viesti sisältää kaikkien julkisten kelikameroiden tiedot ja osoitteen mistä kelikamerakuvat 
 löytyvät. Kuvan osoite muodostuu baseurl:sta, presetid:stä ja .jpg -tiedostopäätteestä. 
 
