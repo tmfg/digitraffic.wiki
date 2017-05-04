@@ -13,6 +13,13 @@ Digitraffic on avoimen datan palvelu. Kaiken palvelusta saatavan tiedon ja palve
 # Tiedotteita
 
 ***
+### 28.04.2017: Vanhojen SOAP-rajapintojen elinkaari päättyy / End of life of the old SOAP APis / 31.8.2017
+
+> Vanhojen SOAP-rajapintojen elinkaari päättyy 31.8.2017. Tuon jälkeen kyseiset rajapinnat eivät enää vastaa. Uusille REST/JSON rajapinnoille löytyy ajantasainen [Swagger-dokumentaatio](https://tie-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html).
+
+> Old Digitraffic SOAP-apis will come to the end of life on 31.8.2017. After that SOAP-APIs wont respond to any requests. New REST/JSON-APIs have up to date [Swagger-documentation](https://tie-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html) online.
+
+***
 ### 9.11.2016: Uudet REST/JSON ja WebSocket -rajapinnat käyttöön
 
 > Digitrafficin-palveluun on tuotu uusia rajapintoja REST/JSON-muodossa ja niiden testaamiseen löytyy hiekkalaatikko osoitteesta [https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html](https://tie.digitraffic.fi/api/v1/data/documentation/swagger-ui.html). Myös LAM-datan lukemiseen on tarjolla WebSocket-rajapinta. Lisää tietoa omilla sivuilla:
