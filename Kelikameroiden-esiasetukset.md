@@ -16,16 +16,16 @@ Hae sivu http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets , vastaus n채ytt채�
     <camerapresetsdata>
        <camerapreset>
           <cameraid>C01502</cameraid>
-          <presetid>C0150201</presetid>
+          <presetid>C0150200</presetid>
      ....
 
 Poimi vastauksesta baseurl ja haluamasi kameran presetid. Muodosta niist채 ja .jpg -tiedostop채채tteest채 kokonainen URL: 
 
-http://weathercam.digitraffic.fi/C0150201.jpg
+http://weathercam.digitraffic.fi/C0150200.jpg
 
 T채ll채 osoitteella voit hakea kelikamerakuvan:
 
-![Kelikamerakuva C0150201](http://weathercam.digitraffic.fi/C0150201.jpg).
+![Kelikamerakuva C0150200](https://weathercam.digitraffic.fi/C0150200.jpg).
 
 
 
