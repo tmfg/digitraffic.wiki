@@ -10,9 +10,9 @@
 >
 > [http://tie.digitraffic.fi/api/v1/data/camera-data/{id}](http://tie.digitraffic.fi/api/v1/data/camera-data/{id})
 
-The message contains all public camera presets including url where you can find the camera pictures. For example image for camera preset C0150201 can be found at [http://weathercam.digitraffic.fi/C0150201.jpg](http://weathercam.digitraffic.fi/C0150201.jpg).
+The message contains all public camera presets including url where you can find the camera pictures. For example image for camera preset C0150200 can be found at [http://weathercam.digitraffic.fi/C0150200.jpg](http://weathercam.digitraffic.fi/C0150200.jpg).
 
-![Kelikamerakuva C0150201](http://weathercam.digitraffic.fi/C0150201.jpg).
+![Kelikamerakuva C0150200](http://weathercam.digitraffic.fi/C0150200.jpg).
 
 ## Current fluency data of links including journey times
 
