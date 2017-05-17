@@ -14,9 +14,9 @@
 
 ## Marine
 
-> [Swagger-dokumentaatio (tuotanto)](https://meri.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
+> [Swagger-dokumentaatio (production)](https://meri.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
 
-> [Swagger-dokumentaatio (testi)](https://meri-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
+> [Swagger-dokumentaatio (test)](https://meri-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
 
 
 # News
