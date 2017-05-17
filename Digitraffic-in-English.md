@@ -1,5 +1,17 @@
 # Digitraffic
 
+# Most commonly used services
+
+> [Swagger-documentation (production)](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
+
+> [Swagger-documentation (test)](https://tie-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
+
+> [Status (tuotanto)](http://status.digitraffic.fi/)
+
+> [Status (testi)](http://status-test.digitraffic.fi/)
+
+# News
+
 > 28.04.2017 Old Digitraffic SOAP-apis will come to the end of life on 31.8.2017. After that SOAP-APIs wont respond to any requests. New REST/JSON-APIs have up to date [Swagger-documentation](https://tie-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html) online.
 
 > 7.10.2015 Digitraffic -interfaces will be updated 8th October. This will cause a short service break for road weather station data and LAM station data. Estimated service break will be at Thursday 8th October between 8am - 3pm.  
