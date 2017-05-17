@@ -2,7 +2,7 @@
 
 # Most commonly used services
 
-## ROAD
+## Road
 
 > [Swagger-documentation (production)](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
 
