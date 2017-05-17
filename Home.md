@@ -12,7 +12,7 @@ Digitraffic on avoimen datan palvelu. Kaiken palvelusta saatavan tiedon ja palve
 
 # Yleisimmät palvelut
 
-## TIE
+## Tie
 
 > [Swagger-dokumentaatio (tuotanto)](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
 
