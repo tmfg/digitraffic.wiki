@@ -10,6 +10,16 @@ Digitrafficin rautatieliikenteen avointa dataa on saatavissa osoitteesta [http:/
 
 Digitraffic on avoimen datan palvelu. Kaiken palvelusta saatavan tiedon ja palvelun dokumentaation käyttölupa on Creative Commons 4.0 Nimeä.
 
+# Yleisimmät palvelut
+
+> [Swagger-dokumentaatio (tuotanto)](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html).
+
+> [Swagger-dokumentaatio (testi)](https://tie-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html).
+
+> [Status (tuotanto)](http://status.digitraffic.fi/).
+
+> [Status (testi)](http://status-test.digitraffic.fi/).
+
 # Tiedotteita
 
 ***
