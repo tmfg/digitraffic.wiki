@@ -2,6 +2,8 @@
 
 # Most commonly used services
 
+## ROAD
+
 > [Swagger-documentation (production)](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
 
 > [Swagger-documentation (test)](https://tie-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
@@ -9,6 +11,13 @@
 > [Status (tuotanto)](http://status.digitraffic.fi/)
 
 > [Status (testi)](http://status-test.digitraffic.fi/)
+
+## Marine
+
+> [Swagger-dokumentaatio (tuotanto)](https://meri.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
+
+> [Swagger-dokumentaatio (testi)](https://meri-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
+
 
 # News
 
