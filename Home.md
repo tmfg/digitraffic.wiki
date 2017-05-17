@@ -12,13 +12,13 @@ Digitraffic on avoimen datan palvelu. Kaiken palvelusta saatavan tiedon ja palve
 
 # Yleisimmät palvelut
 
-> [Swagger-dokumentaatio (tuotanto)](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html).
+> [Swagger-dokumentaatio (tuotanto)](https://tie.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
 
-> [Swagger-dokumentaatio (testi)](https://tie-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html).
+> [Swagger-dokumentaatio (testi)](https://tie-test.digitraffic.fi/api/v1/metadata/documentation/swagger-ui.html)
 
-> [Status (tuotanto)](http://status.digitraffic.fi/).
+> [Status (tuotanto)](http://status.digitraffic.fi/)
 
-> [Status (testi)](http://status-test.digitraffic.fi/).
+> [Status (testi)](http://status-test.digitraffic.fi/)
 
 # Tiedotteita
 
