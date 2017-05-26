@@ -64,6 +64,12 @@ When a link or a TMS station changes from winter speed limits to summer speed li
 
 A batch process updates the messages once each day. The updated message is available at 03:30 Finnish time each night.
 
+## Current road weather forecasts
+
+> [http://tie.digitraffic.fi/api/v1/data/road-conditions](http://tie.digitraffic.fi/api/v1/data/road-conditions)
+
+The message contains weather forecasts for road parts and its updated every five minutes.
+
 ## Current data of TMS Stations (Traffic Measurement System / LAM)
 
 > [http://tie.digitraffic.fi/api/v1/data/tms-data](http://tie.digitraffic.fi/api/v1/data/tms-data)
