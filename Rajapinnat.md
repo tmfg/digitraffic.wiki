@@ -13,7 +13,7 @@
 | Tieasemien tilatiedot                                                        | http://tie.digitraffic.fi/sujuvuus/ws/roadStationStatuses |  | 
 | Kelikameroiden esiasetukset                                                  | http://tie.digitraffic.fi/sujuvuus/ws/cameraPresets |  | 
 | Tiejaksojen keliennusteet                                                    | http://tie.digitraffic.fi/sujuvuus/ws/roadConditions |  | 
-| Häiriötiedotteet                                                           | http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders |  | 
+| Häiriötiedotteet (iältään alle 100 minuuttia)                                                           | http://tie.digitraffic.fi/sujuvuus/ws/trafficDisorders |  | 
 
 
 
