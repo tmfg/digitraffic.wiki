@@ -1,5 +1,5 @@
 ***
-> :bangbang: **This page has deprecated! New pages can be found at** https://www.digitraffic.fi/en/
+> :bangbang: **Tämä sivu on vanhentunut! Uudet sivut** https://www.digitraffic.fi/
 ***
 
 ![Creative Commons -lisenssi](https://i.creativecommons.org/l/by/4.0/88x31.png)
