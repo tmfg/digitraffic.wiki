@@ -36,6 +36,10 @@
 
 ## In English
 
+***
+> :bangbang: **This page has deprecated! New pages can be found at** https://www.digitraffic.fi/en/
+***
+
 ## [Home](Digitraffic-in-English)
 
 *  [Presentation](Presentation)
