@@ -2,7 +2,7 @@
 
 ***
 
-> :bangbang: **This page has deprecated! New pages can be found at** https://www.digitraffic.fi/
+> :bangbang: **This page has deprecated! New pages can be found at** https://www.digitraffic.fi/en/
 
 ***
 
