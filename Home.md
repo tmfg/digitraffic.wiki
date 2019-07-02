@@ -1,5 +1,11 @@
 # Digitraffic
 
+***
+
+> :bangbang: **Tämä sivu on vanhentunut! Uudet sivut** https://www.digitraffic.fi/
+
+***
+
 [Digitraffic in English](Digitraffic-in-English)
 
 Digitraffic on [Liikenneviraston](http://www.liikennevirasto.fi) keräämien liikennetietojen avoimen datan jakelukanava. Tällä hetkellä Digitraffic tarjoaa sekä tie- että rautatieliikenteen tietoja. Tulevaisuudessa palvelua laajennetaan meriliikenteen tiedoilla.
